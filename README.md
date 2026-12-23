@@ -42,9 +42,9 @@ Start with a question about the future, a plan for today or an account of what h
 ## Agent prompt
 
 ```text
-Get the repository files from https://github.com/stephankostyrkin-hue/across and connect the skill only to the current project. Check the file set and hashes against package/MANIFEST.json, copy complete folders, and preserve existing rules and versions. Ask for the project path if you cannot identify it. If setup is blocked, explain the limitation and help in chat using any files you can read.Report separately what was downloaded, what was installed and what is only being used from source. If the skill directory is read-only, use the source for this task and state that activation in future chats is unverified. Keep program execution and global settings outside setup.
+Connect Across from https://github.com/stephankostyrkin-hue/across to my current project. Get the files, read the bundled deployment instructions and complete setup while preserving my existing files and instructions. If the project is unclear, ask where I want to use the skill.
 
-Connect package/skvoz-action using the rules in package/START-HERE.md for unpacked files and verify the setup. Read SKILL.md, the shared prompt and the relevant support mode. If I brought a decision, help identify what matters and compare options. If I brought a task or plan, suggest one manageable next step. If I shared an experience, help me reflect on it. If I have no task yet, ask “What matters more right now: working through a choice, planning your day or talking through what happened?” Start without personal memory. If I want continuity across chats, agree on the folder and permission to read, write and share with the model before accessing personal files. Leave external services inactive.
+Use package/START-HERE.md and package/skvoz-action. After setup, find out what matters to me now, explain how you can help and suggest a manageable first step. If I have already described my situation, start there. Connect personal memory when I ask, after agreeing on the folder and permissions.
 ```
 
 ## Terms and sources
