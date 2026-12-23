@@ -22,6 +22,17 @@ You can also make the process playful: choose an interesting challenge, invent y
 
 Connect the skill and start with what matters to you now: a wish, a decision or something you want to do.
 
+## Agent prompt
+
+```text
+Connect Across from https://github.com/stephankostyrkin-hue/across to my current project. Get the files, read the bundled deployment instructions and complete setup while preserving my existing files and instructions. If the project is unclear, ask where I want to use the skill.
+
+Use package/START-HERE.md and package/skvoz-action. After setup, find out what matters to me now, explain how you can help and suggest a manageable first step. If I have already described my situation, start there. Connect personal memory when I ask, after agreeing on the folder and permissions.
+
+
+Choose the main language from my first message and briefly confirm your choice in your first reply. Use any language I explicitly request. During setup, save the choice for this project so later chats continue in that language. I can ask you to change it anytime.
+```
+
 ## How Across works
 
 Start with a question about the future, a plan for today or an account of what happened. Across adapts the conversation to the situation, linking what matters to choices, choices to action, and experience to the next decision. You can revise the goal, workload and type of support as you go.
@@ -39,16 +50,6 @@ Start with a question about the future, a plan for today or an account of what h
 | Personal profile and memory | With permission, uses selected records and separates your words and observations from hypotheses. Saves agreed findings or preferences to the folder you choose so you can return to them. | Carry context forward and refine support over time. |
 | Connected tools | With a capable client and permission, can work with calendars, reminders, messages, transcripts and search. Markdown works independently of these connections. | Use your own material and move an agreed plan into your existing workflow. |
 
-## Agent prompt
-
-```text
-Connect Across from https://github.com/stephankostyrkin-hue/across to my current project. Get the files, read the bundled deployment instructions and complete setup while preserving my existing files and instructions. If the project is unclear, ask where I want to use the skill.
-
-Use package/START-HERE.md and package/skvoz-action. After setup, find out what matters to me now, explain how you can help and suggest a manageable first step. If I have already described my situation, start there. Connect personal memory when I ask, after agreeing on the folder and permissions.
-
-
-Choose the main language from my first message and briefly confirm your choice in your first reply. Use any language I explicitly request. During setup, save the choice for this project so later chats continue in that language. I can ask you to change it anytime.
-```
 
 ## Terms and sources
 
