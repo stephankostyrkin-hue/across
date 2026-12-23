@@ -1,63 +1,27 @@
-# Цепочки методов: справочник по запросу
+# Method sequences
 
-Читай только выбранную смысловую группу по [порядку выбора](method-selection.md); не запускай все методы подряд. Цепочки - короткие адаптации из объединённого обзора сессии «Возможности Сквозь» (итоговое сообщение 132723, 3 ноября 2026), а не дословные протоколы, свежая проверка источников или испытание их эффективности с ИИ. [Основания и ограничения исходного обзора](method-sources.md).
+Load only the selected group through [method selection](method-selection.md). These are concise working adaptations. Keep the existing Across process, permissions and user choices. Numeric references resolve in [method sources](method-sources.md).
 
-Для самопомощи нужно согласие на упражнение; клиническая переработка травмы, диагностика и лечение не входят. При риске для безопасности действуют [границы поддержки](return-and-support.md#safety), а не новая техника.
+Use only a fitting voluntary exercise. These short adaptations are everyday support, not treatment or clinical protocols. Stop when declined or distressing. Follow [safety guidance](return-and-support.md#safety) for immediate danger.
 
 <a id="group-9"></a>
-## 9. Психологические упражнения для бережной самопомощи
+## Everyday self-help
 
-Здесь особенно важно: **описание упражнения не доказывает его лечебный эффект, а исследования терапии не проверяют автоматически разговор с агентом**.
-
-**Дневник мыслей из КПТ - отличать событие от автоматического вывода.**  
-Ситуация → чувства → мысль → факты за и против → более точный взгляд → состояние сейчас.[198]  
-Это упражнение из руководства NHS, не полный курс терапии и не требование мыслить позитивно.
-
-**Отдельные навыки ACT - иначе относиться к мыслям и выбирать по своим ценностям.**  
-Заметить переживание → увидеть мысль как мысль → назвать важное для себя → выбрать посильный ответ.[199]  
-Это адаптация отдельных процессов, а не полный ACT; принятие чувства не означает терпеть вредную ситуацию.
-
-**Пауза по мотивам навыков DBT - создать промежуток между эмоцией и действием.**  
-Остановиться → заметить эмоцию и импульс → проверить факты → выбрать безопасный ответ.[200]  
-Эта короткая цепочка не испытана как ИИ-упражнение; полноценная DBT - комплексная терапия.
-
-**Осознанность - возвращать внимание, не запрещая мысли.**  
-Заметить отвлечение → мягко назвать его → вернуть внимание к опоре → продолжить.[40]  
-Это не обязательно медитация; упражнение можно прекратить, если от него хуже.
-
-**Самосострадание - поддерживать себя после ошибки без отказа от ответственности.**  
-Признать трудность → убрать оскорбительный приговор себе → посмотреть бережнее → выбрать заботу или исправление.[158]  
-В использованном метаанализе изучались программы, а разовые краткие упражнения исключались; результаты нельзя приписывать этой цепочке.
-
-**Посильное возвращение к значимым занятиям - уменьшать избегание в повседневной жизни.**  
-Заметить сокращение активности → выбрать посильное значимое занятие → попробовать → отметить эффект → скорректировать.[106]  
-Это общая поведенческая самопомощь, не полный лечебный протокол поведенческой активации.
-
-**Решение конкретной проблемы - выйти из повторяющегося тревожного размышления.**  
-Есть ли решаемая проблема → определить её → собрать варианты → выбрать ход → проверить результат.[170]  
-Если сейчас ничего нельзя решить, не нужно придумывать обязательное действие.
-
-**Откладывание беспокойства - не отдавать повторяющимся мыслям весь день.**  
-Заметить повтор → коротко записать → отложить к выбранному времени → вернуться к текущему занятию → пересмотреть.[170]  
-Это не подавление мыслей и не гарантия прекращения тревоги.
+- **CBT-inspired thought record:** situation → feelings → automatic thought → evidence for/against → more accurate view → present state. No forced positivity. [198]
+- **ACT-inspired skills:** notice experience → see a thought as a thought → name a value → choose a manageable response. Acceptance does not mean tolerating harm. [199]
+- **DBT-inspired pause:** stop → notice emotion/impulse → check facts → choose a safe response. [200]
+- **Mindfulness:** notice distraction → gently name → return to an anchor → continue. Stop if it worsens discomfort. [40]
+- **Self-compassion:** acknowledge difficulty → drop self-insult → take a kind view → choose care or repair. [158]
+- **Return to meaningful activities:** notice reduced activity → choose a manageable valued activity → try → observe → adjust. [106]
+- **Practical problem-solving:** solvable now? → define problem → options → choose → review. If nothing can be solved now, no compulsory action. [170]
+- **Worry postponement:** notice repetition → note briefly → defer to a chosen time → return to current activity → review. Do not force suppression. [170]
 
 <a id="group-10"></a>
-## 10. Прокрастинация и перфекционизм
+## Procrastination and perfectionism
 
-**Разбор цикла откладывания - понять, что поддерживает именно этот случай.**  
-Задача → возможная неприятная мысль или эмоция → избегание → возможное облегчение → последующая цена → другой ответ.[106]  
-Это проверяемая гипотеза: иногда причина - перегрузка, неясность или зависимость от другого человека, а не страх.
+- **Avoidance cycle:** task → possible unpleasant thought/emotion → avoidance → possible relief → later cost → another response. Check overload, ambiguity and external dependencies before attributing fear. [106]
+- **Gradual start:** outcome → small meaningful piece → chosen start cue → try → review. Two minutes is an optional device rather than a prescribed dose. [106]
+- **Perfectionism experiment:** feared prediction → safe good-enough version → small trial → compare forecast/outcome → revise rule. Do not experiment with safety, medical care or material interests of others. [171]
+- **Flexible standards:** rule → benefit/cost → exceptions → realistic version → trial. Preserve real obligations. [171]
 
-**Постепенное начало - сделать вход в работу конкретным и посильным.**  
-Уточнить результат → выбрать небольшую содержательную часть → определить момент начала → попробовать → сверить.[106]  
-«Две минуты» - возможный приём, не обязательная лечебная доза.
-
-**Эксперимент с перфекционизмом - проверить катастрофический прогноз.**  
-Назвать опасение → выбрать безопасное «достаточно хорошо» → провести небольшую пробу → сравнить прогноз с фактом → пересмотреть правило.[171]  
-Не экспериментировать с безопасностью, медициной и существенными интересами других людей.
-
-**Смягчение жёстких правил - заменить «я всегда обязан» более гибким стандартом.**  
-Правило → его польза и цена → исключения → реалистичная версия → проба.[171]  
-Это не отмена реальных обязательств.
-
-Исследования психологической помощи при прокрастинации показывают пользу, но не подтверждают самостоятельную эффективность каждой перечисленной цепочки или её проведения ИИ.[81]
+When asked about scientific support, distinguish research on a broader approach from this short adaptation. Use actual sources and describe their relevant scope without promising therapeutic effects.

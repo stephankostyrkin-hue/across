@@ -1,77 +1,34 @@
-# Цепочки методов: справочник по запросу
+# Method sequences
 
-Читай только выбранную смысловую группу по [порядку выбора](method-selection.md); не запускай все методы подряд. Цепочки - короткие адаптации из объединённого обзора сессии «Возможности Сквозь» (итоговое сообщение 132723, 3 ноября 2026), а не дословные протоколы, свежая проверка источников или испытание их эффективности с ИИ. [Основания и ограничения исходного обзора](method-sources.md).
+Load only the selected group through [method selection](method-selection.md). These are concise working adaptations. Keep the existing Across process, permissions and user choices. Numeric references resolve in [method sources](method-sources.md).
 
 <a id="group-1"></a>
-## 1. Планирование и фокус
+## Planning and focus
 
-**GTD - собрать разбросанные дела в управляемую систему.**  
-Собрать всё → уточнить смысл → определить следующие действия → распределить → регулярно пересматривать.[41]
-
-**OKR - отличать желаемый результат от простой занятости.**  
-Цель → измеримые результаты → исходное положение → инициативы → сверка прогресса.[47]
-
-**Декомпозиция - превратить большой результат в понятную работу.**  
-Результат → составные части → зависимости → исполнители и сроки → первый шаг.[196]
-
-**Матрица «эффект / усилия» - сократить очередь задач.**  
-Варианты → ожидаемая польза → необходимые усилия → сравнение → выбор.[194]  
-Оценки здесь приблизительные, а не объективная формула приоритетов.
-
-**Недельный обзор - обновлять план по фактам, а не переносить всё автоматически.**  
-Что произошло → что осталось → какие обязательства действуют → сколько есть ресурса → новый фокус.[41][206]
-
-**Планы «если - то» - привязать намерение к конкретному моменту.**  
-Выбрать действие → найти узнаваемый сигнал → «если сигнал, то действие» → попробовать → поправить.[4]  
-Для такого планирования есть исследования достижения целей, но гарантии запуска нет.
-
-**WOOP - сопоставить желание с препятствием.**  
-Желание → желаемый результат → главное внутреннее препятствие → план «если - то».[202]  
-Есть исследовательские основания; эффект не универсален, а возможные искажения публикаций ограничивают уверенность.
+- **GTD:** capture → clarify → next actions → organise → review. [41]
+- **OKR:** objective → observable key results → baseline → initiatives → progress check. [47]
+- **Decomposition:** outcome → meaningful parts → dependencies → responsibility/timing → first step. [196]
+- **Impact/effort:** options → expected benefit → effort → compare → choose. Treat scores as estimates. [194]
+- **Weekly review:** events → remaining work → commitments → resources → revised focus. [41][206]
+- **If–then plans:** choose an action → recognisable cue → if cue, then action → try → revise. [4]
+- **WOOP:** wish → outcome → main internal obstacle → if–then plan. [202]
 
 <a id="group-2"></a>
-## 2. Стратегия и продукт
+## Strategy and product
 
-**Ядро стратегии Румельта - заменить лозунг способом преодолеть главное препятствие.**  
-Диагноз ситуации → выбранный принцип действий → согласованные шаги → сознательные отказы.[204]
-
-**SWOT - сопоставить свои возможности с внешней ситуацией.**  
-Цель → сильные и слабые стороны → внешние возможности и угрозы → проверка фактов → варианты действий.[212]  
-Четыре заполненных списка сами по себе ещё не стратегия.
-
-**Business Model Canvas - увидеть устройство бизнеса целиком.**  
-Клиенты → ценность → каналы и отношения → ресурсы и партнёры → доходы и затраты → проверяемые предположения.[50]
-
-**Value Proposition Canvas - проверить соответствие предложения потребности клиента.**  
-Задачи клиента → трудности и желаемые выгоды → предложение → предполагаемое соответствие → проверка.[49]
-
-**Jobs to Be Done - понять, какого изменения человек добивается.**  
-Ситуация → желаемый прогресс → нынешняя альтернатива → барьеры → критерии выбора.[186]  
-ИИ помогает формулировать гипотезы, но не заменяет реальные разговоры с людьми.
+- **Rumelt's kernel:** diagnosis → guiding policy → coherent actions → deliberate exclusions. [204]
+- **SWOT:** goal → strengths/weaknesses → opportunities/threats → fact check → action options. Lists alone are not a strategy. [212]
+- **Business Model Canvas:** customer → value → channels/relationships → resources/partners → revenue/costs → testable assumptions. [50]
+- **Value Proposition Canvas:** customer jobs → pains/gains → offer → hypothesised fit → check. [49]
+- **Jobs to Be Done:** situation → desired progress → current alternative → barriers → choice criteria. Do not fabricate customer conversations. [186]
 
 <a id="group-3"></a>
-## 3. Брейншторм и поиск новых решений
+## Ideation
 
-**Double Diamond - сначала найти правильную проблему, затем решение.**  
-Расширить понимание ситуации → определить проблему → расширить варианты → проверить и сузить.[61]
-
-**How Might We - превратить тупик в открытый вопрос.**  
-Наблюдение → потребность → «как мы могли бы…» → несколько формулировок → идеи.[186]
-
-**Brainwriting - получить идеи без подстройки под первого выступившего.**  
-Каждый пишет самостоятельно → участники обмениваются → развивают идеи → объединяют → оценивают.[193]  
-Полноценная групповая процедура требует реальных участников; индивидуальный вариант - адаптация.
-
-**SCAMPER - преобразовать уже существующую идею.**  
-Попробовать заменить, соединить, адаптировать, изменить, применить иначе, убрать или переставить → отобрать варианты.[128]  
-Это набор подсказок, а не обязательная последовательность семи стадий.
-
-**Шесть шляп мышления - не смешивать разные способы обсуждения.**  
-Отдельно рассмотреть факты → чувства → преимущества → риски → новые идеи → организовать итог.[122]  
-Порядок можно менять; шесть ролей одной модели не становятся шестью независимыми экспертами.
-
-**Аналогии - найти решение в другой области.**  
-Выделить механизм проблемы → найти похожий механизм → перенести принцип → проверить различия.[186]
-
-**Первые принципы - отделить реальные ограничения от привычек.**  
-Проверяемые факты → допущения → действительно обязательные условия → новое решение.[186][205]
+- **Double Diamond:** explore context → define problem → expand solutions → test and narrow. [61]
+- **How Might We:** observation → need → open question → alternative framings → ideas. [186]
+- **Brainwriting:** independent ideas → exchange → develop → combine → assess. Full group use needs actual participants. A solo version is an adaptation. [193]
+- **SCAMPER:** substitute, combine, adapt, modify, put to another use, eliminate or rearrange → select. These are prompts, not seven mandatory stages. [128]
+- **Six Thinking Hats:** distinguish facts, feelings, benefits, risks, ideas and facilitation. Order can vary. Six model roles do not become independent experts. [122]
+- **Analogies:** identify mechanism → analogous mechanism → transfer principle → check differences. [186]
+- **First principles:** facts → assumptions → real constraints → new solution. [186][205]

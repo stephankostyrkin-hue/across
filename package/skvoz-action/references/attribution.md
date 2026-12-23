@@ -1,93 +1,38 @@
-# Источники и точный объём адаптации skvoz-action
+# Adapted procedures and provenance
 
-## Статус и граница
-
-Это выборочный перенос методов в документ, не установка четырёх управляющих пакетов. Статус четырёх процедур ниже: ADAPTED_IN_THIS_FILE. Здесь приведены сами адаптированные шаги, а не только ссылки. Соседние тематические файлы содержат совместимые локальные процедуры; эта ветвь не объявляет их текст скопированным из upstream. Исполнение методов в диалоге, работа Obsidian и общая продуктовая приёмка не подтверждены этой ветвью. В SKILL.md добавлены точные указатели на четыре процедуры и уведомления; читается только нужная по теме процедура. Это текстовое подключение, не доказательство загрузки установленным навыком или испытанной совместимости.
-
-Происхождение адаптаций приведено ниже: публичные репозитории, точные commit и выбранные участки. Частные материалы разработки не входят в поставку и не требуются пользователю. Исходные инструкции не дают новых прав. Лицензии доноров и AgentForge NOTICE включены дословно в [third-party-notices.md](third-party-notices.md); лицензия собственного пакета ещё не выбрана.
+This file contains selective procedural adaptations. Licences and applicable notices are preserved in [third-party notices](third-party-notices.md). Read only the relevant adaptation. Host tools and current user permissions govern all actions.
 
 <a id="obsidian"></a>
-## 1. kepano/obsidian-skills - свойства и связи Markdown
+## Markdown properties and links
 
-Репозиторий: `kepano/obsidian-skills`; commit `3ccff5338ea700537839b21900aa5358a0402c98`.
-Исходные участки: `skills/obsidian-markdown/SKILL.md:10-29` (Workflow и Internal Links), `skills/obsidian-markdown/references/PROPERTIES.md:1-40` (Properties, Property Types, Default Properties). MIT, Copyright (c) 2026 Steph Ango (@kepano).
+Source: kepano/obsidian-skills, commit 3ccff5338ea700537839b21900aa5358a0402c98, skills/obsidian-markdown/SKILL.md:10-29 and references/PROPERTIES.md:1-40. MIT, Copyright (c) 2026 Steph Ango (@kepano).
 
-Целевой файл/процедура реального переноса: `references/attribution.md#obsidian`, следующие шаги:
-
-1. В начале разрешённой Markdown-записи помести свойства с устойчивым ID, версией, типом, статусом и источником по нашему файловому договору. Не копируй демонстрационные даты/имена донора. Совместимость с общим YAML-примером не отменяет фактический JSON-заголовок helper между разделителями: читай точный [file-contract.md](file-contract.md).
-2. В производной странице свяжи относящиеся к ней заметки внутренней ссылкой на реально существующую страницу; проверь имя и назначение. Не создавай вторую карточку задачи и не считай ссылку источником прав. Не переносим демонстрационные ссылки донора как действующие страницы.
-3. Содержимое страницы - представление разрешённого оригинала. Перед обновлением проверь контрольные байты; ручная правка означает конфликт, а не право затирания. Это наша адаптация, не гарантия upstream.
-4. После записи проверь фактический файл; отдельно открой представление в Obsidian и проверь чтение/ссылку. Без такого открытия отображение остаётся NOT_RUN.
-
-Соседние точки применения: [file-contract.md](file-contract.md), процедуры «Реальный формат и имена», «Дневник и представления»; [response-quality.md#environment](response-quality.md#environment). Эти файлы не переписаны этой ветвью. Инструменты: read_file/search_files, разрешённая файловая запись или собственный scripts/skvoz_files.py; Obsidian только отдельной разрешённой проверкой. Сам helper не объявляется чужим кодом kepano.
-
-Исключено: Embeds, Bases, Canvas, внешние изображения, Obsidian CLI и установка плагинов. Их перенос: NOT_IMPLEMENTED. Перенос чужого набора свойств целиком и обещание отображения без UI: NOT_IMPLEMENTED.
+Adaptation: use stable ID, version, type, status and source under the actual [file contract](file-contract.md). A helper record has a JSON header, not a generic YAML example. Link a derived page to the existing authorised original and check the target. Do not create another task card or import sample dates/links. Detect manual changes before refreshing views and verify actual files. Obsidian display needs its own actual opening. This adaptation excludes plugins, CLI, embeds, Bases, Canvas and remote images. The helper is locally authored, not kepano code.
 
 <a id="continuation"></a>
-## 2. somsubhro/personal-assistant-kit / pa-creator - чтение и продолжение
+## Read before change and resume
 
-Репозиторий: `somsubhro/personal-assistant-kit`; commit `eb920ce5ab5ca0c05cc8fe6ff78c7eb42adf0238`.
-Исходные участки: `skills/pa-creator/SKILL.md:166`, `198-218`, `249-253`. MIT, Copyright (c) 2026 Som Chatterjee.
+Source: somsubhro/personal-assistant-kit / pa-creator, commit eb920ce5ab5ca0c05cc8fe6ff78c7eb42adf0238, skills/pa-creator/SKILL.md:166,198-218,249-253. MIT, Copyright (c) 2026 Som Chatterjee.
 
-Целевой файл/процедура реального переноса: `references/attribution.md#continuation`:
-
-1. Перед изменением прочитай текущий файл, его ID/версию, права и отзыв; проверь дубли и существующую запись. Не восстанавливай старые права из памяти разговора.
-2. При завершении разрешённого эпизода сохрани сообщённые факты дня и решения, открытое и помехи; настроение/энергию только если человек их сообщил. Дословный оригинал держи отдельно от анализа. Не собирай недостающее по всему архиву.
-3. Обнови существующую точку current ссылкой на сохранённое, точным остатком, стадией и следующим разрешённым шагом. Не создавай конкурирующие HANDOFF/ACTIONS. Незавершённые задачи не становятся автоматическим долгом с обратным отсчётом.
-4. После обрыва сначала прочитай current и точный исход операции. Продолжи только недостающее; недоступная запись означает «не сохранено», а не обещание долговечной памяти.
-
-Соседние точки применения: [diary-and-reviews.md#original](diary-and-reviews.md#original), [diary-and-reviews.md#search](diary-and-reviews.md#search), [return-and-support.md#return](return-and-support.md#return), [planning.md#week](planning.md#week). Инструменты: штатные файловые инструменты и собственный helper с условной записью; фон не нужен.
-
-Адаптированы только чтение перед изменением, факты и короткая передача. Чужие права «не спрашивать разрешения» из строки 218 не перенесены: действуют наши полученные права. Исключены carried-forward/countdown, обязательные утро/неделя, тихая правка PERSONA (162,193-196), удаление черновиков (164), чужие IDs и портрет. Их перенос: NOT_IMPLEMENTED.
+Adaptation: read the actual record, ID/version and current rights before change. Save reported facts, decisions, open items and obstacles in scope, with mood/energy only if reported. Keep originals separate from analysis. Update the existing current pointer with stage and next permitted action. After interruption establish actual outcomes and continue only missing work. This excludes inherited permissions, automatic routines, countdown debt, silent persona edits, draft deletion and the author's profile. See [diary](diary-and-reviews.md#original) and [return](return-and-support.md#return).
 
 <a id="help"></a>
-## 3. jpoindexter/nd-skills - зависимости, достаточный результат и один след
+## Dependencies and sufficient results
 
-Репозиторий: `jpoindexter/nd-skills`; commit `8b697d11d864c7db579863f62d7668d201b99da1`.
-Исходные участки: `skills/nd-task-decomposition/SKILL.md:10-20`, `skills/nd-functional-minimums/SKILL.md:10-20`, `skills/nd-working-memory/SKILL.md:57-77`. MIT, Copyright (c) 2026 Jason Poindexter.
+Source: jpoindexter/nd-skills, commit 8b697d11d864c7db579863f62d7668d201b99da1, skills/nd-task-decomposition/SKILL.md:10-20, skills/nd-functional-minimums/SKILL.md:10-20 and skills/nd-working-memory/SKILL.md:57-77. MIT, Copyright (c) 2026 Jason Poindexter.
 
-Целевой файл/процедура реального переноса: `references/attribution.md#help`:
-
-1. Уточни достаточный результат и реальные зависимости выбранного дела, сохрани ограничения и необратимые шаги. Раздели на содержательные части по зависимостям; выбери наименьший обратимый первый ход, который даёт новую информацию.
-2. При запросе уменьшения отдели обязательные безопасность/согласие/целостность и полезную функцию от полировки. Предложи меньшую рабочую версию, явно назови отложенное. Человек определяет достаточность и может отказаться; безопасное уменьшение не разрешает пропустить права.
-3. Сохрани один рабочий след в существующей точке задачи: результат, сейчас, известное, ограничения, блокер и точный вход продолжения. Не веди второй противоречащий план и не храни диагноз вместо состояния задачи.
-4. При возврате восстанови известное из разрешённых файлов, не задавай повторный вопрос о доступном ответе. При новом факте пересмотри только затронутую часть. Завершение части не завершает всё дело.
-
-Соседние точки применения: [tasks-and-help.md#help](tasks-and-help.md#help), [planning.md#replan](planning.md#replan), [return-and-support.md#return](return-and-support.md#return). Инструменты: тематическая помощь в текущем ответе, адресное чтение, разрешённая файловая запись того же ID. «Наблюдаемый результат» адаптирован как понятная граница работы, не просьба человеку предъявить доказательство; SK-062 не возвращается.
-
-Исключены диагнозы/клинические утверждения, always-on установщики, чужие частоты/численные триггеры и обязательная видимая форма Now/Next/Later при просьбе без списка. Их перенос: NOT_IMPLEMENTED.
+Adaptation: clarify the sufficient outcome and real dependencies. Split by meaningful dependencies and choose a small reversible first move. Preserve consent, safety and data integrity while reducing polish. Keep one task trail with outcome, present state, facts, constraints, blocker and next entry. Reuse known answers and revise only affected parts. A completed part does not complete the whole. Excludes diagnoses, installers, unchosen numerical triggers and compulsory visible layouts. See [task help](tasks-and-help.md#help).
 
 <a id="adaptation"></a>
-## 4. AlekseiUL/agentforge-openclaw - наблюдение отдельно от правила
+## Observations and rule changes
 
-Репозиторий: `AlekseiUL/agentforge-openclaw`; commit `aa1895cebd81e234547e0526c8364f3c4cc69a83`.
-Исходные участки: `references/agent-templates.md:99-107,355-377`; `SKILL.md:280-286` как дополнительное происхождение процесса. MIT, Copyright (c) 2026 Aleksei Ulianov / Sprut_AI; обязательный NOTICE сохранён вместе с лицензией.
+Source: AlekseiUL/agentforge-openclaw, commit aa1895cebd81e234547e0526c8364f3c4cc69a83, references/agent-templates.md:99-107,355-377 and SKILL.md:280-286. MIT, Copyright (c) 2026 Aleksei Ulianov / Sprut_AI. The required NOTICE is preserved.
 
-Целевой файл/процедура реального переноса: `references/attribution.md#adaptation`:
-
-1. Поправку сохрани как наблюдение с исходными словами/ссылкой, контекстом и статусом. Сравни существующее правило и дубль; повторение не объективный диагноз и не автоматическое правило.
-2. Отдельное изменение допустимо только в разрешённом изменяемом слое помощи. Сохрани основание, область, прежнее/новое, версию, статус и способ отмены. Каркас, права, цели и постоянные настройки не меняются.
-3. Сообщи человеку существенное изменение до следующего применения. Несообщённая версия не считается введённой; отказ немедленно ограничивает влияние, отзыв переживает новую сессию/старую копию.
-4. В существующей точке продолжения оставь ссылку на изменение и незавершённое. Следующий вход читает свежие права/отзывы и эту точку, не начинает фоновое наблюдение.
-
-Соседние точки применения: [adaptation.md#learn](adaptation.md#learn), [adaptation.md#profile](adaptation.md#profile), [adaptation.md#update](adaptation.md#update). Инструменты: файлы observations/adaptations выбранного личного дома и текущий ответ, без cron. Имена донора patterns/lessons/status не создаются как параллельный управляющий слой.
-
-Исключены порог «3 повтора», проценты восстановления, hourly handoff/auto diary, создание OpenClaw-агентов/профилей, cron/фон, очистка истории, векторная база, identity/паспорт/чужая команда, модели/защиты. Их перенос: NOT_IMPLEMENTED. Нельзя выдать разрешение донора за наши полномочия.
-
-Указанный commit фиксирует происхождение адаптируемого участка. Эта поставка не включает внутренние журналы прежней проверки и не выдаёт их за испытание у получателя. Проверка происхождения не равна проверке безопасности всего upstream или продуктовой приёмке.
-
-## Не перенесено и не установлено
-
-Telos/Fabric и остальные неописанные донорские файлы: NOT_IMPLEMENTED. SK-055: отдельно включена выборочная исполняемая адаптация Heatmap Habitify, не полный плагин; точный объём ниже. Ссылки в исследовании не реализация метода. Health, SK-062, персонаж/скины, отменённые таймеры, чужой портрет, авторассылки и фоновое наблюдение исключены, не скрыто отложены для включения.
-
-Пакетная копия собственного helper находится в `scripts/skvoz_files.py` относительно корня навыка; SKILL.md теперь указывает на неё и ограничивает применение через terminal после файлового договора и прав, только при показанном недостатке штатных файловых инструментов. Устаревший NOT_IMPORTED для четырёх процедур исправлен в response-quality.md. Прежние hash-снимки сохраняются историей; актуальное равенство helper и manifest проверяет координатор на выпускаемой редакции. Второй управляющий пакет не создавался. Это описание происхождения и границ адаптации, не независимая приёмка текущей версии.
+Adaptation: record the original feedback, context and status as an observation. A rule change is separate and limited to the permitted adaptable layer. Keep old/new, scope, version and undo. Notify the user before the change is used. Refusal/revocation persists across sessions and old copies. Link it from the existing continuation record. Excludes fixed repeat thresholds, recovery percentages, scheduled handoffs, agent/profile creation, cron, history deletion, vector databases and changed security settings. See [adaptation](adaptation.md#learn).
 
 <a id="habits"></a>
-## 5. Habitify - выборочный компонент календарной истории
+## Habitify heatmap
 
-Репозиторий `justrelaxdc/tracker-habits-metrics`, commit `da4f3d30490c1e6ae8b8037e73cb65bd969a6280`, файл `src/components/controls/Heatmap.tsx`: генерация диапазона календарных клеток и отображение дня, признаки начала, до начала, будущего. MIT, Copyright (c) 2025 justrelaxdc. Полный LICENSE включён в third-party-notices.md и scripts/habit_heatmap.LICENSE. Публичное происхождение указано точным commit; внутренние материалы разработки в поставку не входят.
+Source: justrelaxdc/tracker-habits-metrics, commit da4f3d30490c1e6ae8b8037e73cb65bd969a6280, src/components/controls/Heatmap.tsx. MIT, Copyright (c) 2025 justrelaxdc. See [licence](../scripts/habit_heatmap.LICENSE).
 
-Адаптация: Python stdlib `scripts/habit_heatmap.py`, чистое построение SVG/JSON. Это перевод и ограниченная переработка календарного компонента, не простой указатель на upstream и не установка его приложения. Подключение и формат тех же личных записей - [tasks-and-help.md#habits](tasks-and-help.md#habits). Отличия: done/partial/skipped/unknown раздельны; явный today; конфликтующие источники mixed; нет подстановки пропуска по отсутствию записи; нет обнуления.
-
-Исключены Preact/hooks/signals, Obsidian API, trackerStore, plugin.writeLogLine и все кликовые записи, touch handlers, DateService/moment, парсинг vault/плагин/настройки, entry-utils/streak/bad-habit эвристики. Сеть, установка npm, постоянная служба и отдельная история не нужны. Безопасность проверяется для этой адаптации, не всего upstream. Программный результат, модельная цепочка и открытие получателем проверяются отдельно.
-
+The selective executable adaptation in [habit_heatmap.py](../scripts/habit_heatmap.py) renders calendar cells from supplied dates. It distinguishes done/partial/skipped/unknown, explicit today, pre-start/future cells and mixed conflicting sources. Missing marks do not become skips and history is not reset. This excludes the original plugin, UI handlers, stores, vault parsing, streak heuristics and runtime services. It uses no network or separate log. See [habit procedure](tasks-and-help.md#habits).

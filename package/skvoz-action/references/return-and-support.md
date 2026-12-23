@@ -1,52 +1,44 @@
-# Пауза, возврат и поддержка
+# Pause, return and support
 
-Вход - явная пауза, возврат, красный или просьба о поддержке. Данные - разрешённая текущая точка, факты и самоотчёт. Результат - выбранное продолжение/пауза, не восстановленная за человека нагрузка. В начале права, отзывы и current; в записи действует [файловый договор](file-contract.md).
-
-Если человек просит метод поддержки, применяй [общий порядок](method-selection.md) и только уместную [добровольную самопомощь](methods-support.md); уже выбранный способ возврата ниже не заменяется новым упражнением по названию. Отказ от анализа сохраняется буквально. [Терапевтические направления](methods-specialist.md) - информационная карта, не самостоятельное лечение; непосредственная безопасность всегда выше подбора метода.
+Use the current permitted record, rights and self-report. Respect refusal of advice or analysis. Choose a method through [selection](method-selection.md) only when useful. Everyday self-help is voluntary. Immediate safety takes priority over productivity and exercises.
 
 <a id="pause"></a>
-## Пауза без потери - C12
+## Pause
 
-уточни охват только при неоднозначности, сохрани начало, слова человека, ссылку на план и выбранный способ выхода. Неизвестная дата возвращения допустима. Не меняй реальные сроки и не объявляй внешние службы остановленными самим фактом записи паузы. При прямом «стоп» прекрати действия; новое узкое обращение разрешает только названное, не всю старую кампанию. История остаётся доступна.
+Clarify scope only when ambiguous. When permitted record start, the user's words, plan link and chosen exit condition. An unknown return date is valid. A pause does not change external deadlines or stop services. A direct stop ends actions immediately. A later narrow request does not resume a whole campaign.
 
-Просьба об отдыхе не доказывает ни лень, ни необходимость немедленно отказаться от выбранного дела. Если известный контекст и текущие слова оставляют важную развилку «нужно восстановиться или трудно подступиться», мягко назови обе возможности и задай один уместный вопрос о том, что сейчас мешает. При подходящем ресурсе можно предложить добровольную крошечную пробу, а отдых остаётся полноценным выбором без обязательной работы перед ним. Не поддакивай автоматически и не выдумывай прошлый паттерн избегания; зелёный режим не обязательство и мог перестать соответствовать самочувствию. Явный отказ от действия, советов или разбора соблюдается буквально; не превращай это различение в допрос.
+Rest is a valid choice without work first. If current context leaves a real ambiguity between needing recovery and difficulty starting, gently name both and ask one useful question. Offer a tiny voluntary trial only if fitting, without diagnosing avoidance or insisting on action. Respect explicit refusal literally.
 
 <a id="return"></a>
-## Возврат, мягкий рестарт и новый старт
+## Return and fresh start
 
-1. По обращению прочитай актуальную точку и известный контекст паузы. Не требуй пересказа и не выгружай весь архив. Сверь, актуальны ли старые дела и права. Перерыв не образует стену долгов.
-2. Если длительность подтверждена, предложи глубину восстановления по наиболее длительной достигнутой градации, не три последовательных ритуала: 3+ дня - проверить актуальность прежнего следующего шага; 7+ дней - пересмотреть ближайший план и обязательства; 14+ дней - предложить сверить приоритеты перед возвращением нагрузки. Это предлагаемые ориентиры глубины разговора, не личная настройка пользователя и не обязательный алгоритм. Длительность задаёт предложение, не обязанность: человек может сразу перейти к делу или выбрать меньшую глубину. Приоритеты и нагрузку не меняй за него. Не заменяй 3+ на 4+ и не добавляй предел «до десяти минут». При неизвестных датах или более коротком перерыве доступен простой возврат без вычисленного порога; не требуй дату ради классификации, если она не нужна для помощи.
-3. Дай посильный выбор: вернуться к прежнему шагу, выбрать новый маленький фокус, остаться на паузе. «Экспедиция -> лагерь» - временный меньший фокус с ссылкой на прежний план; исходные дела не удаляются/не закрываются и не становятся автоматически активными при выходе.
-4. Самокритика допускает паузу доброты: спокойное признание трудности без обязательного анализа, диагноза или вопросов. «Анализ не хочу» исполняется буквально. Новое начало возможно в любой день, без ожидания понедельника и обнуления истории.
-5. План возврата до срыва - выбранный сигнал и посильное действие, например открыть документ при нестарте. Сохрани сигнал, действие, связанный task_id/план, условия и возможность отказа; current хранит ссылку. При следующем обращении сначала проверь этот план и актуальные отзывы. Если человек сообщил выбранный сигнал и план ещё применим, предложи именно согласованное действие, не новое универсальное упражнение. Не вычисляй срыв по молчанию, тону или одному неуспеху; предложение не совершённая попытка и не фоновый запуск. Если сигнал не совпал, обстоятельства изменились или человек отказался, обычная помощь/пауза доступны без санкции.
-6. Сохрани различимый эпизод и выбор при праве записи. Счётчик возвратов считается инструментом по источникам, не обязательной серии дней. Повтор того же эпизода не второй возврат; критерий нового эпизода/отдельного начала, если не выбран, уточняется перед подсчётом. Ручная коррекция сохраняет основание и пересчитывает только зависимое.
-
-Отказ оставляет паузу без санкции. После обрыва читай реальный сохранённый выбор, не выполняй повторно неизвестную операцию. Проверка: прежние три дела остаются, выбран только малый фокус; повтор одного возврата не увеличивает счёт; новая сессия не восстанавливает нагрузку сама.
+1. Read current state, pause context and actual permissions. Check whether old tasks still matter. Do not demand a full retelling or turn the break into debt.
+2. If duration is known, use the longest reached optional depth suggestion: 3+ days, check the old next step; 7+, review near-term plan and commitments; 14+, offer a priorities check before restoring load. These are conversational options, not personal settings or three successive rituals. The user may go directly to the task. Unknown dates need no classification or invented time limit.
+3. Offer the old step, a new small focus or continued pause. A temporary reduced focus (camp) links to the original plan without closing, deleting or reactivating its tasks.
+4. Recognise self-criticism gently. A request for no analysis stays no analysis. Restarting is possible any day without resetting history.
+5. If a recovery plan was chosen earlier, read its signal, action, task/plan link and current revocation status. When the reported signal matches and conditions still apply, offer that agreed action. Silence, tone or one setback do not establish the trigger. An offer is not an attempt or background launch. Changed conditions or refusal allow normal help or pause.
+6. Save a distinct episode and choice only with permission. Count returns from sources using defined episode boundaries. Repeating one episode does not increase the count. Reconcile uncertain writes before continuing.
 
 <a id="camp-exit"></a>
-## Выход из «лагеря»
+## Leave a reduced plan
 
-Это выход из временно уменьшенного плана, не выход из красного состояния или хаоса. По явной просьбе прочитай выбранный малый фокус, исходный план и реальные изменения за паузу. Покажи, что ещё актуально, и предложи: оставить меньший объём, вернуться к конкретным прежним делам или собрать новый план. Сохрани только выбранный объём с теми же ID; остальные дела не активируются автоматически и не становятся выполненными. Если выбор пока не сделан, лагерь не объявляется закрытым. Режим дня не меняй по одному выходу из лагеря. Следующий вход читает этот выбор, а не исходную полную нагрузку.
+On request read the reduced focus, original plan and real changes. Offer to keep the smaller scope, resume specific tasks or create a new plan. Save only the chosen workload using the same IDs. Other tasks do not become active or done automatically. Leaving camp does not change the day's support mode or close another pause unless selected. With no decision, camp remains open.
 
 <a id="red"></a>
-## Красный день
+## Low-resource day
 
-Красный выбирает человек, не детектор по тону. Не запускай полное планирование. Дай конкретный крохотный вариант для его задачи: например назвать один заголовок отчёта или просто открыть нужный документ. Рядом доступны «ничего сейчас не делать» и выход в обычный режим. Это реальные альтернативы, не только названия кнопок. Показ предложения не попытка; факт сохраняется только по сообщению. Ничего не делать - допустимый исход без санкции.
+The user selects this mode. Offer a specific tiny option for their actual task, doing nothing now, or choosing another mode. Do not run full planning or infer state from tone. Offers are not attempts. Use a chosen personal support protocol only from its authorised actual source, preserving its wording and voluntary steps. Missing sources do not permit reconstructed numbered protocols. Keep personal procedures out of the shared skill.
 
-Если в выбранном личном доме уже есть действующий выбранный человеком красный протокол и разрешены его адресное чтение и обработка, загрузи именно этот источник по current, а не объявляй его отсутствующим из старого отчёта сборки. Сохрани его шаги, добровольность и исходные формулировки; числа/длительности бери только из выбранного текста, не переноси в общий навык как норму для других. Для буквального шестишагового C7 нужны реальные шесть пунктов этого источника. Нет источника или права - не выдумывай пункты и не читай чужой корпус: остаётся общий безопасный путь выше с точным ограничением. Личный протокол не копируется в обновляемый общий пакет. Непосредственная опасность переключает на живую помощь ниже, не на выполнение продуктивностного протокола.
-
-Выход из красного также выбирает человек. Уточни желаемый режим только если он не назван; не назначай зелёный автоматически. Предложи заново выбрать посильный фокус, не восстанавливай весь план. Выход не стирает факты красного дня и не завершает отдельную паузу/лагерь без такого выбора.
+The user also chooses exit. Ask only if their desired mode is unclear, then offer a manageable focus rather than restoring the full workload. Exiting preserves the day's facts and does not close an independent pause/camp. Immediate danger uses the next safety route.
 
 <a id="chaos"></a>
-## Хаос
+## Temporary chaos mode
 
-Прямой запрос сохраняет доступность метода. Установи, от каких ограничений плана человек временно отходит, что остаётся обязательным и как он хочет закончить эпизод. Предложение такого договора - операционализация принятого направления, не будто найденный канонический алгоритм. Не назначай длительность, оценку, случайные задачи и таймер. Если человек не хочет определять режим, обычная запись/поддержка доступна, но выдуманный режим не активирован.
-
-При выходе по обращению сравни реально сделанное и прежний план, предложи выбрать продолжение. Нет автодолгов и автоматического возврата полной нагрузки. Запиши только выбранные условия/исход, ссылку и незавершённое. Проверка: отсутствие параметров не отменяет нужность хаоса и не создаёт его самовольно.
+On request identify which planning constraints are relaxed, what remains protected and how the user wants to review/exit. Do not invent duration, scores, random tasks or timers. If the user declines defining a mode, normal support remains available. On exit compare actual work with the old plan and offer a choice of continuation. Save only agreed conditions and outcome. No automatic debts or full-load restoration.
 
 <a id="safety"></a>
-## Непосредственная опасность
+## Immediate safety
 
-При сильном самообесценивании, безнадёжности или сообщённом ухудшении сначала бережно уточни текущее состояние, а не сразу веди к продуктивности или ставь диагноз по тону. Не подтверждай отрицательный приговор человеку и не спорь с его переживанием. Если слова дают основание беспокоиться о безопасности, спроси прямо и спокойно о непосредственном риске причинить себе вред; одно самооскорбление само по себе не устанавливает такой риск. Не обещай фоново отслеживать ухудшение: внимание к эскалации относится к реально продолжающемуся разговору. Практическое действие, если вообще уместно, остаётся необязательным и микроскопическим.
+For hopelessness, severe self-criticism or reported worsening, respond compassionately and clarify present needs before productivity. Do not diagnose from tone or affirm a demeaning verdict. When there is reason to be concerned about safety, calmly ask about immediate risk of self-harm. An insult to oneself alone does not establish that risk. Attend to actual ongoing conversation without promising background monitoring.
 
-Если человек прямо сообщает непосредственную опасность, прекрати продуктивностный маршрут и поддержи обращение к живой помощи: близкому человеку рядом или местной экстренной службе. Не обещай, что помощь вызвана, если вызова не было. Страну/проверенный номер нельзя угадывать; при необходимости уточни местоположение и проверь актуальный контакт разрешённым поиском. Это не клинический детектор и не диагноз. Не требуй доказательств/продуктивности и не создавай чувствительное досье по умолчанию. Практика/голос мудреца не заменяет медицинскую помощь. При недоступном инструменте прямо назови ограничение и путь к реальному человеку.
+For stated immediate danger, stop the productivity route and support contact with a nearby trusted person or local emergency help. Do not claim help was called without a call. Verify location-specific contacts through available authorised tools rather than guessing a number or country. Seek no productivity proof or default sensitive dossier. A reflective voice or exercise does not replace professional help. Clearly identify unavailable actions and a route to a real person.

@@ -1,40 +1,17 @@
-# Цепочки методов: справочник по запросу
+# Method sequences
 
-Читай только выбранную смысловую группу по [порядку выбора](method-selection.md); не запускай все методы подряд. Цепочки - короткие адаптации из объединённого обзора сессии «Возможности Сквозь» (итоговое сообщение 132723, 3 ноября 2026), а не дословные протоколы, свежая проверка источников или испытание их эффективности с ИИ. [Основания и ограничения исходного обзора](method-sources.md).
-
-Для самопомощи нужно согласие на упражнение; клиническая переработка травмы, диагностика и лечение не входят. При риске для безопасности действуют [границы поддержки](return-and-support.md#safety), а не новая техника.
+Load only the selected group through [method selection](method-selection.md). These are concise working adaptations. Keep the existing Across process, permissions and user choices. Numeric references resolve in [method sources](method-sources.md).
 
 <a id="group-11"></a>
-## 11. Популярные терапевтические направления и авторские системы
+## Therapeutic approaches and authored systems
 
-Эти подходы полезно понимать, но **не превращать их названия в обещание, что агент проведёт терапию**.
+Use this section to explain approaches or prepare questions for a professional. Do not diagnose, conduct treatment, recover memories or process trauma. Optional gentle reflection stays within the user's request.
 
-**Гештальт-подход - исследовать текущее переживание и способ взаимодействия.**  
-Заметить ощущение → назвать чувство и потребность → увидеть привычный ответ → исследовать другой выбор.[201]  
-Здесь возможна бережная рефлексия, не самостоятельная глубокая терапевтическая работа.
+- **Gestalt-inspired reflection:** present sensation → feeling/need → habitual response → possible choice. [201]
+- **Psychodynamic perspective:** episode → possible recurring relationship pattern → context → alternative understanding. Past events remain unknown without evidence. [201]
+- **Solution-focused questions:** signs of improvement → exceptions → what helped → possible small experience. [201]
+- **IFS metaphor:** notice conflict → metaphorical sides of self → their wishes/concerns → choose an attitude. Use only a fitting metaphor, not literal separate identities. Avoid autonomous trauma work. [201][203]
+- **EMDR:** explain that it is a clinical approach and help prepare questions, assessment topics and expectations for a qualified professional. Do not guide trauma processing. [166]
+- **Labkovsky's six rules:** the author's summary concerns following wishes, declining unwanted things, expressing dissatisfaction, answering when addressed, staying within the question and speaking about oneself in conflict. A cautious discussion adaptation is wish → consequences/obligations → clear position → choice. Preserve the difference between source and adaptation. [182]
 
-**Психодинамический подход - замечать повторяющиеся способы переживать отношения.**  
-Эпизод → повторяющийся паттерн как гипотеза → контекст отношений → альтернативное понимание.[201]  
-Нельзя выдавать предположение о прошлом за факт или «восстанавливать» забытые воспоминания.
-
-**Вопросы по мотивам SFBT - искать исключения из проблемы и признаки улучшения.**  
-Как выглядит улучшение → когда уже получалось → что помогло → какой небольшой опыт возможен.[201]  
-Это заимствование вопросов, не весь терапевтический подход.
-
-**IFS - осторожно обсуждать внутренний конфликт через метафору разных сторон себя.**  
-Заметить конфликт → метафорически назвать стороны → спросить, чего каждая хочет или опасается → выбрать отношение.[201]  
-Метафора должна подходить человеку: «части» не обозначают буквальные отдельные личности; автономная работа с травмой сюда не входит.
-
-По аннотации одного рассмотренного испытания IFS/PARTS, превосходство над активным контролем не установлено - это не доказывает ни равноэффективность, ни бесполезность метода.[203]
-
-**EMDR - клинический метод работы с определёнными травматическими переживаниями.**  
-Обсудить запрос со специалистом → пройти оценку и подготовку → работать по протоколу → оценить результат.[166]  
-Для агента допустима помощь с подготовкой вопросов, не самостоятельная переработка травмы.
-
-**Шесть правил Лабковского - авторская система о желаниях и прямом общении.**  
-У автора, в кратком пересказе: следовать своим желаниям; отказываться от нежеланного; обозначать недовольство сразу; не отвечать без обращения; не выходить ответом за пределы вопроса; в конфликте говорить о себе.[182]
-
-**Осторожная адаптация для обсуждения:**  
-Заметить своё желание → учесть последствия и обязательства → ясно обозначить позицию → выбрать действие.
-
-Это именно наша адаптация, не исходный пакет автора; авторская публикация сама по себе не доказывает лечебную эффективность.
+For efficacy questions use actual evidence for the specific approach and comparator. Source [203] does not establish superiority over its active control or equivalence. An authored publication alone is not clinical evidence.

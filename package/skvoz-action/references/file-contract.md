@@ -1,104 +1,85 @@
-# Файловый договор skvoz-action
+# File operations
 
-Контракт пакетного [scripts/skvoz_files.py](../scripts/skvoz_files.py), путь относительно установленного SKILL.md: `VERSION='0.1.1'`, `schema_version=1`. Обновление 0.1.1 добавляет только точное разрешение отдельной папки представлений и привязку её квитанций; ID/версии/схема записей не меняются. Это малый локальный помощник, не база, служба или изоляция инструментов. Python 3.9+, стандартная библиотека, `fcntl` требует macOS/Linux. Один активный писатель. Наличие общего навыка не подключает личный дом.
+This contract describes [skvoz_files.py](../scripts/skvoz_files.py), helper version 0.1.1, schema 1. It requires Python 3.9+ and macOS/Linux (fcntl). Use one cooperating writer. The helper does not read user permissions or current.md, so the agent must enforce the selected scope first.
 
-## Выбор способа хранения
+## Choose the storage path
 
-Договор не требует переводить обычные Markdown-файлы в формат помощника. Сначала прочитай current и существующую карточку. Если дом ведётся штатными файловыми инструментами, сохрани его формат, ID, оригиналы и историю; не обещай атомарность или автоматическое обнаружение зависимостей, которых этот путь не обеспечивает. Если дом уже использует records/versions/operations помощника, его записи меняются только условными операциями помощника. Прямой patch такой записи нарушает согласованность истории и не является запасным путём после конфликта. Новая миграция требует отдельного решения. Следующие разделы API относятся только к формату помощника; общие права и сохранность - к обоим путям.
+Read current and the exact existing record. Keep ordinary Markdown on its existing authorised file-tool route. Do not silently migrate it. An already selected records/versions/operations store uses the helper's conditional operations. Direct patches of managed records bypass its history and are not a fallback for conflicts. General permission, provenance and preservation rules apply to both routes.
 
 <a id="plan-and-views"></a>
-## Обновление плана и представлений
+## Plans and derived views
 
-Ниже применяется выбранный способ хранения.
+Resolve the exact canonical records, view pages, IDs and authorised pointers from the existing personal entry. Reuse those links rather than making another plan. For ordinary Markdown read actual versions and check concurrency before writes. For helper stores use conditional operations and receipts. Update only authorised canonical records, views and pointers, then verify the affected targets/anchors. Partial updates remain partial. Multiple writes are not a single transaction or background synchronisation. A conflict requires reconciliation rather than forced overwrite.
 
-1. По действующему личному входу разреши точные пары оригинал -> представление, связанные ID и разрешённые указатели. Используй существующий учёт связей, не создавай второй план. Конкретные пути и контрольные отметки остаются в личном доме; в общем навыке обновляется процедура, не личная карта адресов.
-2. Для обычного Markdown прочитай исходные редакции всех назначенных целей и учти сохранённые хеши перед записью. Для уже выбранного формата помощника используй только его условные операции и квитанции. `sync_projection` ниже по-прежнему обслуживает ровно пять перечисленных страниц; эта процедура не добавляет произвольные страницы или право расширить корень и не разрешает миграцию.
-3. В пределах выданных прав согласуй изменения оригинала, представлений и действующих указателей; проверь точные записанные цели и затронутые ссылки, включая якоря. Ручной конфликт не разрешается принудительным обновлением или прямым обходом помощника. Если часть целей или указателей вне разрешённой записи, сообщи об оставшейся несогласованности, не выдавая комплект за обновлённый. Несколько операций не становятся общей транзакцией или фоновой синхронизацией.
+## Before access
 
-## До чтения и записи
+Read current permissions, prohibitions, revocations and current.md in the explicitly chosen home before dependent access and after a new session or rights change. Use targeted get rather than a full export. Missing mandatory data blocks the dependent operation.
 
-1. Прочитай действующие разрешения на чтение, запись и облачную передачу, запреты, отзывы и `current.md` явно выбранного дома. После новой сессии или изменения прав прочитай их заново. Недоступный обязательный вход блокирует зависимое действие, не даёт разрешения угадать содержимое.
-2. По `current.md` установи оригинал и устойчивый ID нужной записи. Читай адресно через `get`, не экспортируй весь дом ради обычного запроса. Связанные задачи не копируй. Помощь разговором не требует создания личного дома.
-3. Параметры задаёт вызывающая сторона по полученным правам: `Store(permitted_root, home, *, view_root=None, writable=True, permitted_view_root=None)`. Все пути явные абсолютные; `permitted_root` уже существует; `home` строго внутри него. Без нового аргумента `view_root` остаётся внутри корня. Для отдельной внешней папки передай `permitted_view_root`, точно равный `view_root`, не предку хранилища. Уже существующий родитель должен быть реальной папкой, symlink/traversal и перекрытие с `home` запрещены. Создание при первой записи - только выбранная папка, не цепь родителей; разрешены ровно пять известных страниц, не соседние заметки. Корень личной памяти не расширяется. Не используй путь автора, каталог навыка или случайную рабочую папку как личный дом.
-4. `writable=False` не создаёт каталоги, требует существующие `records/` и `operations/`, запрещает изменения. Для чтения применяй его. Модуль не читает права/current автоматически и не проверяет согласие человека. Проверка путей не ограничивает остальные инструменты агента.
+Store(permitted_root, home, *, view_root=None, writable=True, permitted_view_root=None) takes explicit absolute paths. permitted_root must exist and home must be strictly inside it. The skill folder, author's home or an arbitrary working directory are not personal memory defaults. By default view_root stays in the root. For a separate view folder, permitted_view_root must equal view_root exactly, with a real existing parent, no traversal/symlinks and no overlap with home. Only the chosen folder can be created, not a chain of parents. The personal root is not widened. A read-only Store uses writable=False, needs existing records/ and operations/, and creates nothing. Path checks do not constrain other host tools or hostile concurrent writers.
 
-## Реальный формат и имена
+## Stored records and exact API
 
-`records/ID.md`: байты `---\n`, однострочный JSON UTF-8 с сортированными ключами и без лишних пробелов, `\n---\n`, затем точные UTF-8 байты тела. CRLF/LF, отрицания, emoji и конечные переводы строк тела не нормализуются.
+records/ID.md starts with bytes ---\n, one-line compact sorted-key UTF-8 JSON, then \n---\n and the exact UTF-8 body. Preserve body line endings, negations, emoji and final newlines.
 
-| Поле сохранённого заголовка | Тип и смысл |
+| Header field | Meaning |
 |---|---|
-| `id` | строка, устойчивый ID записи |
-| `type` | строка из параметра `kind`; не поле `kind` в заголовке |
-| `schema_version` | целое `1` |
-| `version` | положительное целое, новая запись `1`, обновление +1 |
-| `status` | строка, по умолчанию `active` |
-| `source` | строка до 4096 символов, по умолчанию пустая |
-| `links` | объект `{relation: destination_id}` |
-| `link_versions` | объект `{relation: destination_version}` на момент записи |
-| `dependencies` | объект `{dependency_id: {version: int, hash: str}}` |
+| id | Stable record ID |
+| type | Value of the kind argument, not a header named kind |
+| schema_version | Integer 1 |
+| version | Positive integer, starts at 1 and increments on update |
+| status | String, default active |
+| source | String up to 4096 characters, default empty |
+| links | Relation name → destination ID |
+| link_versions | Relation name → destination version at write time |
+| dependencies | ID → {version: int, hash: str} |
 
-`get(record_id, *, version=None, check_dependencies=True)` добавляет `body` (строка), `content_hash` (SHA-256 **всего файла**, 64 строчных hex), `stale` (bool), `stale_dependencies` (отсортированный список ID). `version=None` читает текущую запись; целое `version` - историческую. При проверке зависимостей сравниваются текущие байты зависимого файла с сохранённым hash; отсутствующий файл также делает результат stale. Это не фоновое обновление обзора и не обход links.
+get(record_id, *, version=None, check_dependencies=True) returns those fields plus body, content_hash (lowercase SHA-256 of the entire file), stale and sorted stale_dependencies. version=None reads current, a version number reads history. Dependency checking compares declared file hashes and missing files. It does not traverse all links or refresh downstream summaries.
 
-ID операции, записи, `kind`, `status` и имя отношения удовлетворяют `[A-Za-z0-9][A-Za-z0-9_-]{0,95}`. Значения не исправляются. Закрытого списка типов и статусов нет; используются, например, `task`, `diary-original`, `correction`, `analysis`, `review`, `active`, `partial`. Только `diary-original` имеет специальный запрет обновления. Links указывают на уже существующие записи; `parent`, `source`, `correction` - имена отношений, а не отдельные специальные поля. Модуль не проверяет смысл отношений и не предотвращает циклы.
+Identifiers, kind, status and relation names match [A-Za-z0-9][A-Za-z0-9_-]{0,95}. Values are not repaired. There is no closed kind/status enum. Examples include task, diary-original, correction, analysis, review, active and partial. Only diary-original has a special immutable-update restriction. Links require existing records. parent/source/correction are relation names, not separate special fields. Meaning and cycles are not validated.
 
-`put(operation_id, record_id, body, *, kind='task', source='', expected_version=None, expected_hash=None, status='active', links=None, dependencies=None)` возвращает `{status: 'applied', record: ...}`. Входные `dependencies` отличаются от заголовка: `{ID: положительная_версия}`; текущие байты зависимости должны совпадать с исторической версией. Для обновления задавай все желаемые `source/status/links/dependencies`: это полная замена записи, не частичный patch. Тело - строка до 16 MiB UTF-8; отдельный управляемый файл до 17 MiB, входной JSON CLI до 16 MiB.
+put(operation_id, record_id, body, *, kind='task', source='', expected_version=None, expected_hash=None, status='active', links=None, dependencies=None) returns {status: 'applied', record: ...}. Input dependencies use ID → positive version, unlike stored headers. Current dependency bytes must match that historical version. Updates replace the full record, so supply all desired source/status/links/dependencies. Body limit is 16 MiB UTF-8, a managed file 17 MiB, CLI input 16 MiB.
 
-## Запись, повтор и неизвестный исход
+## Writes, retries and recovery
 
-- Новый task: выбери неиспользуемые ID записи/операции, передай тело и нужные связи, проверь возвращённую запись через адресный `get`.
-- Guarded update (условное обновление): сначала `get`, затем новый ID операции и `expected_version` и/или `expected_hash` из прочитанного. Если заданы оба, должны совпасть оба. `expected_version` - положительное целое, не bool; hash - точный lowercase SHA-256. Для отсутствующего объекта ожидаемая версия/hash означает конфликт. Тип существующей записи менять нельзя.
-- Даже совпавшие токены не разрешают ручную правку: текущие полные байты должны совпасть с `versions/ID/N.md`. Модуль не принимает ручной файл как новую контрольную версию. При конфликте остановись, сохрани черновик отдельно в разрешённой области и согласуй различие; не сбрасывай контрольные файлы и не обходи отказ прямой записью.
-- Точный повтор: тот же `operation_id` и все те же параметры (включая тело, условия, source/status/links/dependencies) возвращают прежний проверенный результат без нового эффекта. Другой payload с тем же ID даёт `ValueError`. После нового обновления повтор старой операции возвращает **историческую квитанцию**, проверенную по архиву; текущую версию читай отдельным `get`.
-- Неизвестный исход: сначала `recover(operation_id)` с тем же домом и, для представлений, тем же `view_root`. Он проверяет конкретную цель/архив и намерение, не повторяет запись цели. `applied` подтверждает результат, `not_applied` означает эффект ещё не применён, `conflict` требует остановки и разбора. При `not_applied` новая попытка только после решения, с новым ID. Отсутствующая квитанция даёт `FileNotFoundError`, не доказательство отсутствия эффекта.
+- For a new task choose unused record/operation IDs and verify the returned result with a targeted get.
+- For an update get the current record, then use a new operation ID and expected_version and/or expected_hash. Both supplied guards must match. Versions are positive integers excluding bool. Hashes are exact lowercase SHA-256. A guard for a missing object conflicts. Existing record kind cannot change.
+- Current bytes must also match versions/ID/N.md. A manual edit cannot become a trusted baseline merely by obtaining fresh tokens. On conflict stop, preserve a draft in permitted scope and reconcile without resetting control files or direct writes.
+- Repeating an operation with identical parameters returns its verified receipt without a second effect. A different payload under the same ID raises ValueError. An old operation after a later update returns its historical result. Use get for the current version.
+- On an uncertain outcome use recover(operation_id) with the same home and view_root before any new write. applied confirms its result, not_applied means the target effect has not occurred, and conflict requires reconciliation. A retry after not_applied needs a decision and a new ID. A missing receipt is FileNotFoundError, not proof of no effect.
 
-Версии хранятся дословно в `versions/ID/N.md`; существующий архив не заменяется. Ссылка на названную историческую версию ведёт в этот неизменный файл либо читается через `get --id ID --version N`; `records/ID.md` и `current.md` - изменяемые указатели без обещания прежнего номера версии. Для links вместе с link_versions разрешай исторический объект по обоим полям. Не подписывай current как неизменную «версию N»: после следующей записи такая подпись станет ложной. Проверяй не только существование цели, но и ID/номер версии и при необходимости hash. Старые неверные локаторы в тестовых свидетельствах не переписывай задним числом; новые результаты указывают на правильные архивы. `operations/OP.json`: `state` (`intent`/`applied`), `payload_hash`, `target`, `before_hash` (строка либо null), `after_hash`, `result`, `archive` (путь либо null), `extra` (объект либо null). Новые projection-операции дополнительно сохраняют `view_root`; recover с другим путём возвращает conflict до чтения цели или изменения квитанции, в том числе для applied. Для внешней папки при восстановлении повтори точное разрешение. Старые квитанции без привязки допустимы только внутри прежнего корня, не мигрируются наружу. Намерение записано перед архивом/целью. `extra` у представления содержит `path`, `before_hash`, `value` для контрольной отметки. Порядок записи одного файла: временный файл рядом с целью, fsync файла, os.replace, fsync каталога, сверка байтов.
+versions/ID/N.md is an immutable byte-preserving archive. Use it or get with an explicit version for historical references. records/ID.md and current.md are mutable. Resolve links with link_versions to the corresponding historical object and verify ID/version/hash as needed.
 
-## Дневник и представления
+operations/OP.json contains state (intent/applied), payload_hash, target, before_hash (string/null), after_hash, result, archive (path/null), extra (object/null). Projection receipts bind view_root. A different root conflicts before target reads or receipt changes, including applied operations. Repeat exact external-folder permission on recovery. Legacy unbound receipts only work inside the old root. Intent precedes archive/target writes. Projection extra holds path, before_hash and value. Per-file writes use a nearby temporary file, fsync, os.replace, directory fsync and byte check. There is no atomic multi-file operation.
 
-Оригинал: отдельный ID, `kind='diary-original'`, дословное тело. Поправка: другой ID, `kind='correction'`, `links={'source': original_id}`. Анализ: третий ID, `kind='analysis'`, ссылка `source` на оригинал и при необходимости `correction` на поправку. Исправление анализа - новая версия анализа с условием, не замена оригинала. Для каждого производного анализа/обзора явно объявляй `dependencies` на версии действительно использованных записей, а не только `links`: одни ссылки не обеспечивают автоматический признак `stale`. Обновлённый анализ делает прямо зависящий обзор stale без переписывания обзора. Добавление отдельной поправки к неизменному оригиналу само по себе его hash не меняет: адресно пометь связанные выводы устаревшими и обнови разрешённый анализ с учётом поправки. Модуль проверяет только перечисленные зависимости, не весь граф: если устарел анализ, основанный на нём обзор нельзя использовать как актуальный лишь потому, что байты анализа ещё не обновлены. Прочитай относящуюся цепочку и оставь непересчитанное явно устаревшим. В обычном Markdown выполняй те же смысловые отметки явно, без обещания автоматического `stale`.
+## Diary and stale dependencies
 
-`sync_projection(operation_id, page, body, *, mode)` принимает только страницы `Сегодня`, `Неделя`, `Мой курс`, `Опоры`, `Как мне помогать` и режимы `init`, `auto`, `explicit_refresh`.
+Store exact originals under a separate ID and kind='diary-original'. A correction uses another ID, kind='correction', links={'source': original_id}. Analysis uses a third ID, kind='analysis', links to source/correction and conditional updates. Declare dependencies on actual used versions, not just links. A changed declared dependency marks its consumer stale. A correction added beside an unchanged original does not change its hash, so explicitly invalidate affected conclusions and update authorised analysis. Follow relevant dependency chains instead of treating unchanged intermediate bytes as proof of freshness. Ordinary Markdown needs equivalent explicit stale markers.
 
-- `init` - первое разрешённое заполнение отсутствующей страницы. Существующая неучтённая страница не усыновляется.
-- `auto` - только `Сегодня`/`Неделя`; для остальных `status='skipped'`, страница не меняется. Для допустимой страницы без baseline нужен init.
-- `explicit_refresh` - обновление по явной просьбе, но **не принудительное затирание** ручной правки; сначала init.
-- `home/projections/PAGE.json` хранит `{hash, page, operation_id}`. Несовпадение текущих байтов с baseline, а также повторный init существующей страницы дают `{status:'conflict', page, proposed, actual_hash, baseline_hash}`. Предложение лежит в `home/proposals/OP.md`, исходная страница сохранна. Это возвращённый конфликт, не обязательно исключение. До живого подключения отдельно разреши место предложений; не переноси тестовый дом в заметки молча.
-- Успешное представление возвращает `{status:'applied', page, content_hash}`, его архив - `projection-versions/OP.md`. Пропущенный auto записывает служебный `outcomes/OP.json`. Представление и baseline не общая транзакция; recover может закончить отметку после проверки цели. Поздняя ручная правка - конфликт, не автоматическое слияние.
+## Derived pages
 
-## CLI и экспорт
+sync_projection(operation_id, page, body, *, mode) accepts only these exact API identifiers: Сегодня, Неделя, Мой курс, Опоры, Как мне помогать. They are storage keys, not instructions to reply in Russian. Their content uses the selected primary language. Modes are init, auto and explicit_refresh.
 
-Через `terminal` CLI вызывается как `python3 -B /ABS/SKILL/scripts/skvoz_files.py --root ABS_ROOT --home ABS_HOME [--views ABS_VIEWS] [--view-scope ABS_EXACT_FOLDER] ACTION`, где `/ABS/SKILL` - фактически найденный каталог установленного навыка, не буквальное имя и не cwd. `--view-scope` для внешней папки должен точно равняться `--views`, также при recover; не передавай широкий родительский каталог. ACTION: `put`, `get`, `recover`, `project`, `export`. `put`/`project` читают JSON stdin с точными именами параметров соответствующего API; `get --id ID [--version N]`, `recover --op OP`. Для project нужен явный `--views`. Короткий вызов `put` приведён ниже через `subprocess.run`, команды всех пяти действий - в [инженерном примере](file-examples.md); тело не интерпретируется как команда.
+- init creates a missing authorised page. Existing untracked pages are not adopted.
+- auto changes only Сегодня/Неделя. Others return skipped. Eligible pages without a baseline need init.
+- explicit_refresh is an explicit update, not permission to overwrite manual edits, and also needs initialisation.
+- home/projections/PAGE.json stores hash, page and operation_id. Baseline mismatch or repeated init returns a conflict with page, proposed, actual_hash and baseline_hash. The proposal is home/proposals/OP.md and the source page stays intact. A returned conflict need not be an exception. Authorise proposal locations before live use.
+- Success returns status, page and content_hash and archives projection-versions/OP.md. Skipped auto creates outcomes/OP.json. Page and baseline are separate effects. recover can finish the control mark after verifying the target. Later manual edits cause conflicts rather than automatic merging.
 
-Код возврата 0: applied/skipped/чтение; 2: conflict/not_applied/ошибка. Успешный результат и возвращённые conflict/not_applied - JSON stdout, исключение - JSON stderr `{status:'error', error, message}`. `Conflict` наследует `ValueError`; область/права - `PermissionError`, отсутствующее - `FileNotFoundError`. Ошибка не обещает отката: устанавливай исход по ID операции. `get`/`export` CLI открывают Store только для чтения; `--read-only` также запрещает запись другим действиям, включая recover.
+## CLI and export
 
-`Store.export()` и `export_home(permitted_root, home)` дают `{schema_version:1, helper_version:'0.1.1', records:[...], versions:[...]}` - все текущие записи и сохранённые версии с ID/связями и полями get. `export_home` не создаёт дом. Экспорт - отдельное полномочное полное чтение, не обычный вход. Он **не** включает права, current, представления, квитанции, предложения и baseline; не является резервной копией восстановления операций. Останови писателя на время экспорта: общего атомарного снимка нескольких файлов нет. Импорта/миграции API нет.
+Use the actual installed skill path:
 
-Блокировка `.lock` добровольная, только для сотрудничающих писателей. Защита путей отвергает `..`, недопустимые относительные пути и symlink в обслуживаемой области; это не защита от враждебного редактора/подмены квитанций, гонки внешней правки после проверки, синхронизатора или двух Mac. Нет атомарности комплекта, гарантии физического сбоя питания, автоматической уборки оставшихся после убийства процесса `.skvoz-*` или обновления личной памяти вместе с общим навыком.
+    python3 -B /ABS/SKILL/scripts/skvoz_files.py --root ABS_ROOT --home ABS_HOME [--views ABS_VIEWS] [--view-scope ABS_EXACT_FOLDER] ACTION
+
+For external views, --view-scope must exactly equal --views, including on recover. Actions are put, get, recover, project and export. put/project receive JSON stdin using the API parameter names. get takes --id ID and optional --version N. recover takes --op OP. project requires --views.
+
+Exit 0 covers applied/skipped/reads. Exit 2 covers conflict/not_applied/errors. Ordinary outcomes are JSON stdout. Exceptions are JSON stderr with status, error and message. Conflict subclasses ValueError. PermissionError and FileNotFoundError describe scope/missing-file failures. An error is not rollback evidence. Reconcile by operation ID. get/export are read-only and --read-only blocks writes, including recover.
+
+Store.export() and export_home(permitted_root, home) return schema_version, helper_version, records and versions. export_home creates no home. Export is an authorised full read, not routine entry. It excludes permissions/current, views, receipts, proposals and baselines and therefore is not a recovery backup. Pause cooperating writers for export. There is no atomic full snapshot or import/migration API.
+
+The advisory .lock coordinates cooperating writers only. Path validation does not isolate a malicious editor, forged receipt, synchroniser or second machine. There is no guaranteed cleanup after killed processes or complete crash/power-loss recovery.
 
 <a id="operational-client"></a>
-## Обычная запись без создания проверочной программы
+## Everyday writes
 
-Перед сохранением адаптации проверь временной порядок из [договора пресета](adaptation.md#presentation): требуемый предварительный показ должен быть реальным видимым сообщением до вызова записи. Если его ещё не было, текст «уже показано» в payload запрещён; выбери честное ожидающее состояние.
-
-Для повседневной записи передавай данные существующему помощнику в памяти через JSON stdin; отдельные файлы `*-request.json` и разовая программа не нужны. Это уменьшает лишние копии личного текста и не смешивает запись данных с разработкой кода. Используй доступный программный инструмент с `subprocess.run`; при одном terminal допустим эквивалентный короткий вызов Python без сетевых действий. Не создавай файл программы только ради переноса этого вызова. Пример ниже - форма вызова с уже установленными по правам `helper`, `permitted_root`, `home` и точным `request`, не готовые личные значения:
-
-```python
-import json
-import subprocess
-run = subprocess.run(
-    ['python3', '-B', str(helper), '--root', str(permitted_root),
-     '--home', str(home), 'put'],
-    input=json.dumps(request, ensure_ascii=False), text=True,
-    capture_output=True, timeout=30)
-print(run.stdout)
-print(run.stderr)
-if run.returncode != 0:
-    raise RuntimeError('Запись не подтверждена; прочитать конкретную квитанцию/конфликт')
-```
-
-Сначала выбери точные ID и условия из адресного `get`; после записи прочитай возвращённый объект/нужную квитанцию тем же существующим помощником. Не запускай весь инженерный набор для каждой записи. При неизвестном исходе сначала `recover`, не повтор `put` с другим ID. Этот путь не отменяет права, условную запись, проверку результата или запрет обхода отказа. Не переименовывай запрос в другой формат, чтобы скрыть реальные изменения кода, и не меняй регистрацию проверок.
-
-Не создавай временный проверочный скрипт ради индикатора, если менялись только личные данные и нужная проверка уже выполнена адресным чтением. Если служебное продолжение всё же потребовало проверку, установи её относимость и реальное ограничение, затем верни человеку исходный полезный результат по [договору ответа](response-quality.md#response). Служебный статус не является новым личным поручением. При настоящей правке программного кода соответствующее испытание обязательно; этот раздел не разрешает его скрыть или пропустить.
-
-Полный сохранённый [инженерный пример](file-examples.md) вынесен отдельно: новая версия его не удаляет и не ослабляет файловые проверки. Это не обязательная часть ежедневного входа.
+Follow the [preview order](adaptation.md#presentation) when the user requested preview before saving. Keep status pending notification until actual delivery. Pass JSON in memory to the existing helper with subprocess.run and separate arguments. Avoid extra request files or a new program merely to save personal data. Choose IDs/guards from targeted get, inspect the returned object/receipt and use recover before retrying uncertain effects. Do not run engineering tests for every ordinary record write. For a code change run the relevant permitted check. [Executable examples](file-examples.md) are separate, explicit engineering work.

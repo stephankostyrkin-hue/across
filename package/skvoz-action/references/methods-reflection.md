@@ -1,38 +1,21 @@
-# Цепочки методов: справочник по запросу
+# Method sequences
 
-Читай только выбранную смысловую группу по [порядку выбора](method-selection.md); не запускай все методы подряд. Цепочки - короткие адаптации из объединённого обзора сессии «Возможности Сквозь» (итоговое сообщение 132723, 3 ноября 2026), а не дословные протоколы, свежая проверка источников или испытание их эффективности с ИИ. [Основания и ограничения исходного обзора](method-sources.md).
+Load only the selected group through [method selection](method-selection.md). These are concise working adaptations. Keep the existing Across process, permissions and user choices. Numeric references resolve in [method sources](method-sources.md).
 
 <a id="group-7"></a>
-## 7. Рефлексия и обучение
+## Reflection and learning
 
-**Цикл Гиббса - превратить пережитый эпизод в понимание.**  
-Что произошло → что чувствовал → что получилось → как это объяснить → вывод → возможный следующий опыт.[142]  
-Можно остановиться на понимании, если план сейчас не нужен.
+- **Gibbs:** description → feelings → evaluation → analysis → conclusion → possible next experience. Understanding can be enough. [142]
+- **After Action Review:** expected → actual → what worked/why → what to improve/how. [139]
+- **Stop/Start/Continue:** stop → start → preserve → choose change → review effect. [197]
+- **Active retrieval:** study → close source → recall/solve → check → examine error. [150]
+- **Spaced practice:** recall → revisit later → check gaps → adjust interval. [150]
+- **Self-explanation:** explain in own words → why → gap → clarify → explain again. [150]
 
-**After Action Review - извлекать уроки без поиска виноватого.**  
-Что ожидали → что произошло → что удалось и почему → что улучшить и как.[139]
-
-**Stop / Start / Continue - быстро пересмотреть способ работы.**  
-Что прекратить → что начать → что сохранить → выбрать изменение → проверить эффект.[197]
-
-**Активное воспроизведение - проверять знания, а не ощущение знакомого текста.**  
-Изучить → закрыть источник → вспомнить или решить → свериться → разобрать ошибку.[150]
-
-**Интервальное повторение - удерживать знания дольше.**  
-Вспомнить сейчас → повторить позже → проверить пробелы → скорректировать следующий интервал.[150]
-
-**Самообъяснение - находить пропуски в понимании.**  
-Объяснить своими словами → раскрыть «почему» → найти пробел → уточнить → объяснить заново.[150]
-
-Для воспроизведения и распределённой практики в использованном обзоре основания сильнее, чем для самообъяснения; это данные об обучении, не гарантия эффективности любого ИИ-тренажёра.[150]
+Learning exercises require a learning request. A diary entry does not automatically start training or homework.
 
 <a id="group-8"></a>
-## 8. Общение, границы и мотивация
+## Communication and motivation
 
-**Ассертивность - ясно просить и отказывать без агрессии и самоотказа.**  
-Наблюдаемый факт → своё переживание и позиция → конкретная просьба или отказ → ответ другой стороны.[105]  
-Не гарантирует согласия и не предполагает опасную конфронтацию.
-
-**Мотивационное интервьюирование - разбираться в противоречивом отношении к переменам.**  
-Выслушать обе стороны → отразить смысл → найти собственные основания человека → обсудить готовность → оставить выбор.[165]  
-Это не способ скрыто убедить человека; отказ от изменения допустим.
+- **Assertiveness:** observed fact → own feelings/position → specific request/refusal → other person's response. Avoid unsafe confrontation and guaranteed agreement. [105]
+- **Motivational interviewing-inspired conversation:** hear both sides → reflect meaning → identify the user's reasons → discuss readiness → preserve choice. Never use it to covertly persuade. Declining change is valid. [165]

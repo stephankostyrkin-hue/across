@@ -1,10 +1,12 @@
-# Инженерные примеры файлового помощника
+# File helper examples
 
-Этот материал нужен только при явной проверке или изменении программной механики. Не исполняй его ради обычного сохранения дела, дневника или картинки. Он создаёт вымышленные тестовые данные и проверяет API, а не помогает с текущей личной задачей. Для обычной записи используй короткий клиент в [файловом договоре](file-contract.md#operational-client).
+Use only for an explicitly requested engineering check or code change. Everyday storage uses the [operational client](file-contract.md#operational-client). The example creates fictional data in a new temporary home under a selected test directory. It does not access personal data.
 
-## Проверенный вымышленный пример
+Save the Python block as check_examples.py in an authorised test location and run:
 
-Пример не зависит от проекта автора. Сохрани единственный блок Python ниже как `check_examples.py` в разрешённой тестовой папке. Через `terminal` запусти `python3 -B <путь-к-примеру> --skill-dir <каталог-установленного-SKILL.md> --fixtures <существующая-разрешённая-тестовая-папка>`. Аргументы передавай отдельно или заключай пути в кавычки. Нужны Python 3.9+ и macOS/Linux; это необязательная инженерная проверка. Скрипт создаёт только новый временный вымышленный дом внутри явно указанной тестовой папки, не читает личные данные и оставляет свидетельства там. Не указывай личный дом в качестве тестовой папки. Искусственный обрыв использует существующий `Store.fault`; это проверка механики файлов, не реальный диалог/интеграция.
+    python3 -B /ABS/check_examples.py --skill-dir /ABS/installed-skill --fixtures /ABS/authorised-test-directory
+
+Python 3.9+ and macOS/Linux are required. Pass paths as separate arguments. Never use a personal home as the fixture directory. The simulated interruption uses Store.fault. This checks file mechanics, not conversation or service integration.
 
 ```python
 import argparse
@@ -235,5 +237,3 @@ print(json.dumps(dict(status='PASS', cli_calls=len(observed),
       'CLI put/get/recover/project/export', 'read-only/full export limits']),
     ensure_ascii=False))
 ```
-
-Проверка этого блока не подтверждает разрешения настоящего дома, работу Obsidian, календаря, диалогов, обычного нового Desktop-входа, независимую приёмку или готовность всего продукта. Экспорт ручной правки читает её как есть, но не узаконивает последующее обновление и не переписывает исторические версии.

@@ -1,55 +1,44 @@
-# Выбор метода по смыслу запроса
+# Choose a method for the request
 
-Это общий способ подбора и применения метода внутри «Сквозь», не новый голос, агент или обязательный ритуал. Голос отвечает за манеру помощи; метод - за ход работы; режим дня и права на запись остаются отдельными. Никакой метод не расширяет доступы и не разрешает внешнее действие.
+Conversation mode, working method, day mode and access rights are independent. A method never grants access or authorises an external action.
 
 <a id="select"></a>
-## От запроса к подходящей процедуре
+## Selection and use
 
-1. Определи нужный результат по словам человека: готовый материал, план, выбор, идеи, объяснение проблемы, понимание опыта, обучение, поддержка или просто разговор. Учитывай существенные ограничения и уже известные факты. Не назначай скрытую причину, диагноз или личные ценности. Простой ответ, просьба «только текст», свободный разговор и явный отказ от методик не требуют фреймворка.
-2. Для содержательного разбора сопоставь несколько разных кандидатов по смыслу: подходит ли цель, хватает ли входных данных, допустимы ли риск и усилие, поможет ли процедура получить нужный результат. Обычно достаточно двух-трёх, это не квота и не полный перебор библиотеки. Не выводи скрытые рассуждения или обязательную таблицу выбора; если полезно, коротко назови выбранный способ и причину. Явно выбранный человеком метод выше автоматического подбора, пока не конфликтует с безопасностью; объясни конкретный конфликт, не меняй выбор молча.
-3. Сначала найди подходящий существующий навык в доступном каталоге агента: используй уже известные описания, при недостатке - штатный список навыков. Совпадение названия недостаточно: загрузи тело выбранного навыка через `skill_view` или эквивалентный доступный инструмент и сверь его цель, входы и ограничения с задачей. Применяй его содержательную процедуру, а не упоминай название вместо работы. Не перебирай все навыки и не загружай все голоса. Известный неподходящий навык не получает приоритет перед уместным методом только потому, что установлен.
-4. Если подходящего навыка нет, проверь уже описанную цепочку: сначала относящийся процесс «Сквозь», затем нужную группу карты ниже. Загрузи только выбранный справочник. Достаточная существующая процедура переиспользуется без второго плана, новых карточек и повторной анкеты. Не делай каталог единственным допустимым списком методов.
-5. Только если нет ни подходящего доступного навыка, ни подходящей готовой цепочки, переходи к [знаниям текущей модели](#outside). Наличие неподходящих вариантов не означает, что этот переход запрещён. Найденный метод должен решать исходную задачу, а не менять её ради удобства схемы.
-6. Пройди применимые шаги выбранного метода с реальным содержанием: получи недостающий существенный вход, проведи разбор или подготовь материал, свяжи итог с нужным результатом. Известное не спрашивай снова. Для пошагового упражнения не вываливай всю анкету; готовое самостоятельное решение можно дать сразу. Если шаг неприменим или нет данных, явно ограничь нужный вывод, не заполняй пробел выдумкой.
-7. Закончи на достаточном результате: решение, идеи, план, понимание или прояснённое переживание. Размышление не обязано стать задачей. Дополнительный метод нужен только для конкретного незакрытого вопроса; не запускай каскад ради полноты. При смене метода сохрани факты и сделанное, замени только способ продолжения. Отказ и просьба «давай без методик» прекращают процедуру без уговоров и скрытого продолжения той же анкеты. Запись, применение решения и внешнее действие следуют отдельным действующим правам, не названию метода.
+1. Identify the requested outcome, relevant facts and constraints. A simple answer, text-only request, free conversation or refusal of methods needs no framework.
+2. Consider a small number of genuinely fitting approaches by goal, inputs, risk and effort. The user's chosen method wins unless a specific safety conflict applies. Explain a conflict rather than silently switching. Keep internal comparison private and name the chosen approach briefly only when useful.
+3. Prefer a suitable available skill after reading its actual procedure through supported tools. Known unsuitable skills do not get priority just because installed. Do not list/load everything or claim reading from a name alone.
+4. Otherwise use the relevant Across process and bundled group below. Reuse an existing plan and facts without another questionnaire.
+5. If neither fits, use the [known-method fallback](#outside). A method must serve the original request rather than change it.
+6. Apply meaningful steps to actual content. Ask only for necessary missing input. An interactive exercise unfolds gradually, while a complete standalone answer can be given immediately. Preserve gaps instead of fabricating them.
+7. Stop at a sufficient result, including understanding alone. Use another method only for a real unresolved need. Switching preserves facts and prior work. Refusal ends the procedure without persuasion or its hidden continuation. Writing and external effects follow their own permissions.
 
 <a id="outside"></a>
-## Если подходящего нет в локальном наборе
+## Known-method fallback
 
-Обратись к знаниям используемой модели о методах за пределами установленных навыков и этой карты; для этого не нужен новый агент, установка пакета или смена модели. Сначала подбери известный тебе подход по задаче, затем восстанови его рабочую последовательность: **когда уместен -> какие факты нужны -> шаги -> полезный результат -> ограничения и выход**. Сопоставь с контекстом человека и действительно примени, не останавливайся на предложении когда-нибудь создать навык.
+Use a reliably known approach from the current model's knowledge without another agent, installation or model change. Reconstruct when it fits → inputs → steps → useful output → limits/exit. Apply it, rather than only offering to create a skill later. Describe it as an adaptation when relevant. Invent no established name, author, research, quote or verification claim.
 
-Обозначь происхождение кратко и честно, например: «В локальной карте подходящего не нашёл; предлагаю известный мне метод …, ниже его адаптация для нашей задачи». Не говори «проверил источники», «установлен», «научно доказан» или «точный протокол автора», если такого подтверждения нет. Название, авторство, исследования и цитаты не сочиняются. Уверенная реконструкция известного метода всё равно не равна дословному воспроизведению первоисточника.
-
-Знания модели - первая дополнительная опора, не запрет адресной проверки: при неуверенности в методе, требовании источника/актуальности или высоких последствиях ошибки проверь подходящий первичный источник доступным разрешённым поиском. Не отправляй туда личный рассказ целиком. Нет источника/сети/права - назови точный предел и помоги в безопасной части; не подменяй отсутствующую проверку уверенностью. Это узкая проверка выбранного подхода, не новый обзор рынка и не автоматическая установка.
-
-Если и надёжно известный внешний метод не подходит, предложи прозрачную рабочую схему под задачу, пометив её собственной адаптацией, либо уточни единственный недостающий смысловой выбор. Не изобретай известное название для своей схемы. Новую общую процедуру не сохраняй автоматически в каркас навыка: применяются действующие правила [адаптации](adaptation.md), права и уведомление об изменении; разовая помощь не постоянное изменение системы.
+When uncertain, asked for sources/current facts or facing high consequences, verify the specific primary source with permitted tools. Do not send a personal account wholesale into a query. An unavailable source limits that claim while safe help continues. This does not authorise a market survey or installation. If no known method fits, offer a transparent task-specific approach or ask the one consequential missing question. Persistent changes follow [adaptation](adaptation.md).
 
 <a id="map"></a>
-## Карта существующих входов
+## Routes
 
-Сначала ищется подходящий доступный навык; таблица помогает сузить выбор и задаёт готовый резерв при его отсутствии. Указанные имена - кандидаты из исследования, не гарантия наличия у другого пользователя. Нет инструмента загрузки - не утверждай, что прочитал навык: остаётся доступная цепочка с честной границей.
-
-| Зачем пришёл человек | Возможный существующий навык | Готовая цепочка и связанный процесс |
+| Need | Optional skill candidate | Bundled route |
 |---|---|---|
-| Планировать, разобрать очередь, пересмотреть неделю | `weekly-review-planning` | [GTD, фокус, неделя, если-то, WOOP](methods-work.md#group-1); [планирование](planning.md) сохраняет права, ID и выбранные личные процедуры |
-| Выбрать стратегию или понять ценность продукта | `good-strategy-bad-strategy`, подходящий продуктовый навык | [Стратегия, SWOT, канва, JTBD](methods-work.md#group-2); [курс](planning.md#course), без обязательной стратегии для бытового дела |
-| Придумать или переработать идеи | подходящий уже доступный навык проработки идеи | [Брейншторм, SCAMPER, аналогии, первые принципы](methods-work.md#group-3); результатом могут остаться идеи |
-| Сравнить варианты и риски | `council-four-voices` только для действительно сложной развилки | [Матрица, premortem, инверсия, последствия](methods-decisions.md#group-4); [развилка](tasks-and-help.md#meaning) |
-| Понять сбой или узкое место | `systematic-debugging` для технической неисправности, а не любого переживания | [Причины, PDSA, ограничения, обратные связи](methods-decisions.md#group-5); [адресная помощь](tasks-and-help.md#help) |
-| Проверить предположение, разобрать данные | `define-hypothesis`, `discover-interview-synthesis` при реальных интервью, `research` при заказанном исследовании | [Исследовательский цикл](methods-decisions.md#group-6); факты и гипотезы не смешиваются |
-| Понять опыт, подвести итог, научиться | `meta-thinking-coach` только при запросе тренировки | [Гиббс, AAR, обучение](methods-reflection.md#group-7); [дневник и обзор](diary-and-reviews.md), без обязательного домашнего задания |
-| Обсудить просьбу, границы или неоднозначное желание | подходящий доступный навык общения, если есть | [Ассертивность и исследование мотивации](methods-reflection.md#group-8); свободный разговор допустим |
-| Получить бережную помощь при трудности или откладывании | существующий адресный метод «Сквозь» | [Добровольная самопомощь](methods-support.md#group-9), [прокрастинация и перфекционизм](methods-support.md#group-10); [помощь](tasks-and-help.md#help) и [возврат](return-and-support.md) |
-| Понять популярный терапевтический подход | не автоматический запуск терапии | [Информационная карта и границы](methods-specialist.md#group-11); подготовка вопросов специалисту вместо клинического протокола |
+| Plan or review work | weekly-review-planning | [Planning/focus](methods-work.md#group-1), [existing plan](planning.md) |
+| Choose strategy or value | good-strategy-bad-strategy or a suitable product skill | [Strategy/product](methods-work.md#group-2) |
+| Develop ideas | A suitable available ideation skill | [Ideation](methods-work.md#group-3) |
+| Compare decisions/risks | council-four-voices only for a fitting complex choice | [Decisions](methods-decisions.md#group-4) |
+| Diagnose a process issue | systematic-debugging for technical faults | [Diagnosis](methods-decisions.md#group-5), [help](tasks-and-help.md#help) |
+| Check a hypothesis or data | define-hypothesis, discover-interview-synthesis for actual interviews, research when requested | [Evidence cycle](methods-decisions.md#group-6) |
+| Reflect or learn | meta-thinking-coach only for requested training | [Reflection](methods-reflection.md#group-7), [diary](diary-and-reviews.md) |
+| Communicate or explore motivation | A suitable available communication skill | [Communication](methods-reflection.md#group-8) |
+| Cope with difficulty or avoidance | An appropriate existing Across process | [Self-help](methods-support.md#group-9), [procrastination](methods-support.md#group-10), [return](return-and-support.md) |
+| Understand a therapeutic approach | Informational explanation | [Specialist boundaries](methods-specialist.md#group-11) |
+
+These names are candidates, not required installed dependencies. Use actual availability and fit.
 
 <a id="boundaries"></a>
-## Ограничения не меняются от метода
+## Boundaries
 
-- Клинические направления не назначаются по догадке о человеке и не проводятся агентом как лечение. Для добровольного безопасного упражнения нужна соответствующая просьба или согласие; одно эмоциональное слово этого не разрешает. Не вести самостоятельную переработку травмы, не «восстанавливать» воспоминания и не обещать излечения. При непосредственной опасности применяется [путь живой помощи](return-and-support.md#safety), а не выбор ещё одной техники.
-- Несколько ролей модели не реальные независимые эксперты; групповая методика с одной моделью называется адаптацией. Нельзя сочинять интервью, голосования и внешние наблюдения. Многоагентный совет не запускается автоматически ради метода.
-- Предполагаемая причина остаётся гипотезой; критерии и ценности принадлежат человеку; расчёты выполняются инструментом. Авторское описание и научное исследование не доказывают эффективность нашего диалога.
-- Внешние `idea-refine`, `pm-skills` и `brainstorming` в исходном исследовании - прочитанные кандидаты, не установленные зависимости: не импортируй их права, коммиты, фоновые серверы и обязательные согласования в бытовую помощь.
-
-## Адресная проверка применения
-
-Проверяется не наличие названия, а след: подходящий контекст -> реально загруженный доступный метод или честно выбранный резерв -> шаги с содержанием -> нужный результат; смена/отказ сохраняют контроль человека. Для текущего диалога достаточно этой смысловой сверки, не нового проверяющего агента. Инженерные тесты и независимая приёмка - отдельная порученная работа, не каждое обращение.
+Clinical techniques are not diagnoses or treatment instructions. A safe optional exercise needs a fitting request or consent. Do not conduct trauma processing, recover memories or promise healing. Immediate danger follows [live support](return-and-support.md#safety). Multiple model roles are not independent experts. Never invent interviews, votes or observations. Group methods with one person/model are adaptations. Values and criteria belong to the user, causes remain hypotheses and calculations use tools. Validate content → applied steps → requested result, not a method name or file's presence.

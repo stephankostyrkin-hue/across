@@ -1,55 +1,29 @@
-# Цепочки методов: справочник по запросу
+# Method sequences
 
-Читай только выбранную смысловую группу по [порядку выбора](method-selection.md); не запускай все методы подряд. Цепочки - короткие адаптации из объединённого обзора сессии «Возможности Сквозь» (итоговое сообщение 132723, 3 ноября 2026), а не дословные протоколы, свежая проверка источников или испытание их эффективности с ИИ. [Основания и ограничения исходного обзора](method-sources.md).
+Load only the selected group through [method selection](method-selection.md). These are concise working adaptations. Keep the existing Across process, permissions and user choices. Numeric references resolve in [method sources](method-sources.md).
 
 <a id="group-4"></a>
-## 4. Решения в неопределённости
+## Decisions under uncertainty
 
-**Многокритериальная матрица - сравнить варианты, хорошие по разным причинам.**  
-Варианты → критерии → приоритеты критериев → оценки → проверка чувствительности → выбор.[136][195]  
-Приоритеты выражают ценности человека: агент не должен назначать их молча.
-
-**Premortem - заранее разобрать возможный провал.**  
-Представить, что план сорвался → назвать причины → выделить опасные → придумать защиту и ранние сигналы.[186]
-
-**Инверсия - понять, чего нужно избежать.**  
-Как гарантированно ухудшить ситуацию? → опасные действия → ограничения → более устойчивый вариант.[185][205]
-
-**Вероятностное мышление - не путать уверенность с вероятностью.**  
-Посмотреть на похожие случаи → оценить исходные шансы → учесть отличия → получить новые данные → пересмотреть оценку.[205]  
-Статистику нельзя придумывать ради убедительного ответа.
-
-**Мышление второго порядка - учитывать последствия последствий.**  
-Прямой эффект → реакция людей и системы → следующий эффект → побочные последствия → выбор.[205]
-
-**Номинальная группа - выбирать приоритеты без власти самого громкого участника.**  
-Идеи индивидуально → обмен по очереди → уточнение → личное ранжирование → обсуждение результата.[72]  
-Требует группы; согласие участников не доказывает истинность решения.
+- **Multi-criteria matrix:** alternatives → criteria → user-chosen priorities → estimates → sensitivity → choice. Never silently assign the user's values. [136][195]
+- **Premortem:** imagine failure → causes → important risks → prevention/early signals. [186]
+- **Inversion:** how could this get worse? → risky actions → constraints → sturdier option. [185][205]
+- **Probabilistic thinking:** comparable cases/base rates → relevant differences → new evidence → revised estimate. Invent no statistics. [205]
+- **Second-order thinking:** direct effect → reactions → next effects → side effects → choice. [205]
+- **Nominal group:** independent ideas → round-robin sharing → clarification → private ranking → discussion. Requires a real group. Agreement alone is not truth. [72]
 
 <a id="group-5"></a>
-## 5. Диагностика проблем и улучшение процессов
+## Diagnosis and process improvement
 
-**Пять «почему» - пройти от симптома к проверяемой причине.**  
-Конкретный сбой → предполагаемая причина → подтверждение → следующий уровень → проверка исправления.[192]  
-Не обязательно спрашивать ровно пять раз; нельзя выдумывать единственную причину.
-
-**Диаграмма Исикавы, или «рыбья кость», - рассмотреть несколько классов причин.**  
-Проблема → группы причин → возможные факторы → данные → проверка главных версий.[67]
-
-**PDSA - учиться на небольших изменениях.**  
-Спланировать и сделать прогноз → попробовать → изучить результат → изменить подход → повторить.[147]
-
-**Теория ограничений - улучшать звено, которое действительно сдерживает результат.**  
-Найти ограничение → лучше использовать его → согласовать остальную работу → расширить ограничение → проверить новое.[205]
-
-**Петли обратной связи - увидеть, почему решение может создавать новую проблему.**  
-Факторы → взаимные влияния → усиливающие и сдерживающие петли → задержки → точка вмешательства.[205]  
-Стрелки на схеме - гипотезы, пока связи не подтверждены.
+- **Five whys:** specific fault → suspected cause → evidence → deeper cause → check correction. Exactly five questions and a single cause are not required. [192]
+- **Fishbone:** problem → cause groups → factors → data → check main explanations. [67]
+- **PDSA:** plan/predict → try → study → adapt → repeat. [147]
+- **Theory of Constraints:** identify constraint → exploit → subordinate other work → elevate → check new constraint. [205]
+- **Feedback loops:** factors → influences → reinforcing/balancing loops → delays → intervention. Arrows are hypotheses until supported. [205]
 
 <a id="group-6"></a>
-## 6. Исследование и проверка предположений
+## Evidence and hypotheses
 
-**Исследовательский цикл - отличать правдоподобное объяснение от подтверждённого.**  
-Вопрос → доступные сведения → конкурирующие объяснения → проверка → вывод с указанием неопределённости.[208][209]
+**Research cycle:** question → available evidence → competing explanations → check → conclusion with uncertainty. [208][209]
 
-В агентной работе это означает: не сочинять интервью и данные, искать опровержения своей версии и сохранять связь между выводом и основанием.
+Preserve source-to-conclusion links, seek counterevidence and invent no interviews or data.

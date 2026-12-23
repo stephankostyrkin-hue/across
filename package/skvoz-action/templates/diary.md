@@ -1,21 +1,23 @@
 # {{entry_title}}
 
-Пустой образец: originals и analysis - отдельные файлы по файловому договору, не общий оригинал.
+Render headings and field labels in the project’s primary language. Preserve placeholders and existing storage keys.
+
+
+Blank template. Original and analysis are separate files under the file contract.
 
 ID: {{input_id}}
-Тип: {{original_or_analysis}}
-Версия: {{version}}
-Статус: {{status}}
-Источник: {{source}}
-Получено: {{received_at}}
-Описанный день: {{known_date_or_unknown}}
-Связанный оригинал/версия: {{original_link_if_analysis}}
+Type: {{original_or_analysis}}
+Version: {{version}}
+Status: {{status}}
+Source: {{source}}
+Received: {{received_at}}
+Described day: {{known_date_or_unknown}}
+Original/version link: {{original_link_if_analysis}}
+Original body: {{literal_received_text_only_in_original}}
 
-Тело оригинала: {{literal_received_text_only_in_original}}
-
-Для отдельного анализа:
-События: {{supported_events}}
-Хорошее: {{supported_good}}
-Чувства и мысли: {{reported_or_explicit_hypotheses}}
-Что изменить: {{proposals_not_obligations}}
-Поправки/зависимые выводы: {{links}}
+For a separate analysis:
+Events: {{supported_events}}
+Good things: {{supported_good}}
+Feelings/thoughts: {{reported_or_explicit_hypotheses}}
+Possible changes: {{proposals_not_obligations}}
+Corrections/dependent findings: {{links}}

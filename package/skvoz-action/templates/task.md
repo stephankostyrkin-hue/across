@@ -1,19 +1,22 @@
 # {{title}}
 
-Образец, не созданная задача. Точный файловый формат выбирается по file-contract.
+Render headings and field labels in the project’s primary language. Preserve placeholders and existing storage keys.
+
+
+Blank template. Use the existing format under file-contract.md.
 
 ID: {{stable_existing_or_new_id}}
-Тип: {{task_or_subtask}}
-Версия: {{version}}
-Статус: {{status}}
-Источник: {{source}}
-Область: {{optional_label}}
-Цель: {{optional_goal_id}}
-Проект: {{optional_project_id}}
-Родитель: {{optional_parent_id}}
-Связи: {{links}}
-Срок: {{optional_due}}
-Плановый день: {{optional_planned_day}}
-Серия/экземпляр: {{optional_series_and_instance}}
-Описание: {{optional_details}}
-Заметки/история/попытки: {{linked_records}}
+Type: {{task_or_subtask}}
+Version: {{version}}
+Status: {{status}}
+Source: {{source}}
+Area: {{optional_label}}
+Goal: {{optional_goal_id}}
+Project: {{optional_project_id}}
+Parent: {{optional_parent_id}}
+Links: {{links}}
+Due: {{optional_due}}
+Planned day: {{optional_planned_day}}
+Series/instance: {{optional_series_and_instance}}
+Details: {{optional_details}}
+Notes/history/attempts: {{linked_records}}

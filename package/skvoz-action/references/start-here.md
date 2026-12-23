@@ -1,31 +1,26 @@
-# Первый запуск и перенос
+# First contact and transfer
 
-В первом ответе подтверди основной язык по правилу SKILL.md и переходи к задаче. Если в проекте уже сохранён язык, используй его до новой явной просьбы человека.
+## Start without setup
 
+Apply the language rule in SKILL.md. Read any existing project language preference before selecting one. Confirm a newly selected language in the first reply and help with the task immediately. Read SKILL.md, common conversation rules and one appropriate mode from references/voices/ relative to the installed skill. Setup and implementation-only questions use the relevant instructions without personal memory or a support exercise. No memory folder means no personal-file access or claim of persistence.
 
-## Без настройки
+## Bootstrap personal memory
 
-Прочитай SKILL.md, references/voices/common.md и один выбранный голос. Файлы references/voices/ читай по пути относительно установленного SKILL.md через штатное чтение, если инструмент навыков не показывает эту папку. Помоги с текущей просьбой сразу. Нет личного дома - нет чтения личных файлов и обещания сохранения. Отдельные методические навыки, Obsidian, Python и внешние сервисы для разговора не обязательны.
+1. When the user wants persistence, agree on a separate exact folder, read/write scope and processing by the selected model. A remote agent sees its own machine's paths.
+2. Inspect only the permitted folder and local rules. An empty new home may lack permissions.md and current.md. Explain the minimal initial files and use explicit consent from this conversation for that bootstrap write. A permissions template grants nothing by itself.
+3. An existing home follows its current rules and entry. Missing or inaccessible required files in an established home block dependent access. Never initialise over it as though it were empty.
+4. Prefer ordinary Markdown for a new home. Create only permissions.md containing actual choices and current.md linking to it, known gaps and the next step. Add other files when needed. Do not import demonstration values.
+5. Verify the result through confirmed tool output or read-back. Report partial writes precisely. Later sessions reread current rights and revocations rather than importing them from an old copy.
 
-## Новая личная память без замкнутого круга
+Conversation mode and methods work without writing. Project language preferences can be stored during authorised project setup without creating personal memory. File transfer alone does not provide synchronisation. Avoid concurrent writers to a home.
 
-1. Если человек хочет сохранять результаты, установи точную отдельную папку, права чтения/записи и допустимость передачи выбранной модели. Наличие папки не даёт этих прав; не назначай дом автора или каталог навыка. Удалённый агент работает с путями своей машины, не автоматически с компьютером, на котором открыт чат.
-2. У нового дома может ещё не быть permissions/current: это первый запуск, не повреждение существующей памяти. Объясни, какие файлы предлагаешь создать, и используй явное согласие из текущего диалога как основание только для этой начальной записи. Сам файл разрешений не выдаёт новые права.
-3. Проверь точную папку на существующие файлы и местные правила, не читая соседнее. Если это существующий дом, не запускай инициализацию поверх него; прочитай его правила и current. Если обязательный файл существующего дома исчез или отозван доступ, останови зависимую запись до выяснения, не считай это новым пустым домом.
-4. Для нового дома предложи обычный Markdown. После разрешения создай только permissions.md с фактически выбранными правами и current.md со ссылкой на него, отсутствующими пока данными и следующим шагом. Пустой permissions-шаблон из пакета не считается согласием. Дневники, задачи и настройки создавай по необходимости, не копируй демонстрационные значения.
-5. Прочитай созданные данные доступным проверочным способом, если инструмент сам не подтвердил их. Скажи, что реально сохранено. При частичной записи перечисли сделанное и остаток; не объявляй весь дом готовым. В новом чате вновь читай актуальные permissions/current, а не права из старой копии.
+## Optional components
 
-Голос и метод не зависят от права записи. Даже если человек не хочет папку, можно планировать, обсуждать опыт и готовить тексты в чате. Перенос файлов между машинами не создаёт синхронизации; для одного дома избегай одновременных писателей.
+- skvoz_files.py supports conditional records on Python 3.9+ and macOS/Linux. See [file contract](file-contract.md). Ordinary Markdown needs no migration. An unavailable helper does not permit bypassing its existing format.
+- habit_heatmap.py renders SVG/JSON from supplied marks. It does not collect marks. Saving and displaying an image are separate actions.
+- Calendars, Reminders, Telegram, voice and search use available host connections under [external actions](external-actions.md). Missing connections leave useful drafts in chat. Installation or configuration needs its own authority.
+- Additional method skills are optional candidates. Bundled procedures remain available.
 
-## Необязательные компоненты
+## Update and disable
 
-- skvoz_files.py: Python 3.9+, macOS/Linux; дополнительная проверка версий и исходов записей. Выбирается отдельно по file-contract.md, не обязателен для Markdown. В Windows без Linux-среды не запускай его и не обходи проверки существующего формата прямой записью.
-- habit_heatmap.py: Python 3.9+, стандартная библиотека; строит SVG/JSON по переданным отметкам, сам их не собирает. Сохранение и просмотр картинки - отдельные действия.
-- Календарь, Reminders, Telegram и голос: необязательные подключения по external-actions.md. Названные там навыки могут отсутствовать у получателя. Тогда объясни недоступность зависимого подключения и предложи текстовый результат; не выдумывай команды, не устанавливай зависимости и не меняй конфигурацию без отдельного разрешения.
-- Другие навыки методик - кандидаты, не обязательный комплект установки; встроенные цепочки остаются доступны.
-
-## Обновление и возврат
-
-Меняй только каталог навыка, не личную память. Сначала сохрани прежнюю версию вне сканируемого skills-каталога и сравни локальные правки. Не держи две копии с одним name внутри активного каталога. Не перезаписывай существующую установку без разбора различий. После обновления открой новый чат и явно загрузи skvoz-action; прежний чат может хранить уже прочитанные инструкции. Откат инструкции не откатывает личные результаты, отозванные права или внешние события.
-
-Внутренние обозначения SK/OWN/R/C/AT в справочниках - исторические метки требований, не команды и не обязательные внешние файлы. Для использования достаточно изложенных процедур. Утверждения о прежней проверке не являются проверкой установки получателя.
+Update only the authorised skill folder. Preserve the previous edition outside discovery and compare local modifications before replacement. Keep one active copy per skill name. A new chat may be needed for refreshed discovery. Removing or rolling back the skill preserves personal records, current revocations and external actions.

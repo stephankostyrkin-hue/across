@@ -1,10 +1,10 @@
-# Уведомления о сторонних материалах
+# Third-party notices
 
-Эти уведомления относятся только к выбранным адаптациям, описанным в [attribution.md](attribution.md). Они не устанавливают лицензию собственных материалов skvoz-action. Установщики и полные управляющие пакеты доноров не включены. Тексты ниже сохранены дословно из имеющихся локальных LICENSE и NOTICE.md, без перевода и сокращения.
+These notices apply to the selective adaptations in [attribution.md](attribution.md). Their licences do not assign a general licence to the author's material. The complete upstream licence and NOTICE texts below are preserved in their original wording.
 
 ## kepano/obsidian-skills
 
-Commit: `3ccff5338ea700537839b21900aa5358a0402c98`. Исходный файл: `LICENSE`.
+Commit: `3ccff5338ea700537839b21900aa5358a0402c98`. Source file: `LICENSE`.
 
 ```text
 MIT License
@@ -32,7 +32,7 @@ SOFTWARE.
 
 ## somsubhro/personal-assistant-kit
 
-Commit: `eb920ce5ab5ca0c05cc8fe6ff78c7eb42adf0238`. Исходный файл: `LICENSE`.
+Commit: `eb920ce5ab5ca0c05cc8fe6ff78c7eb42adf0238`. Source file: `LICENSE`.
 
 ```text
 MIT License
@@ -60,7 +60,7 @@ SOFTWARE.
 
 ## jpoindexter/nd-skills
 
-Commit: `8b697d11d864c7db579863f62d7668d201b99da1`. Исходный файл: `LICENSE`.
+Commit: `8b697d11d864c7db579863f62d7668d201b99da1`. Source file: `LICENSE`.
 
 ```text
 MIT License
@@ -88,7 +88,7 @@ SOFTWARE.
 
 ## AlekseiUL/agentforge-openclaw
 
-Commit: `aa1895cebd81e234547e0526c8364f3c4cc69a83`. Исходные файлы: `LICENSE`, `NOTICE.md`.
+Commit: `aa1895cebd81e234547e0526c8364f3c4cc69a83`. Source files: `LICENSE`, `NOTICE.md`.
 
 ```text
 MIT License
@@ -133,7 +133,7 @@ This notice is technical attribution metadata. It does not make legal claims abo
 
 ## justrelaxdc/tracker-habits-metrics (Habitify)
 
-Commit: `da4f3d30490c1e6ae8b8037e73cb65bd969a6280`. Исходный файл: `LICENSE`; выборочно адаптирован Heatmap.tsx.
+Commit: `da4f3d30490c1e6ae8b8037e73cb65bd969a6280`. Source file: `LICENSE`; selective adaptation of Heatmap.tsx.
 
 ```text
 MIT License

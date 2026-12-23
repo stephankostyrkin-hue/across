@@ -1,15 +1,18 @@
-# Права личной памяти
+# Personal memory permissions
 
-Пустой образец, не действующее разрешение. Заполняется только по явному решению пользователя. Не помещать секреты, токены или пароли.
+Render headings and field labels in the project’s primary language. Preserve placeholders and existing storage keys.
 
-- Точный дом: {{absolute_home_path}}
-- Основание и область согласия: {{user_decision}}
-- Разрешённое чтение: {{read_scope_or_none}}
-- Разрешённая запись: {{write_scope_or_none}}
-- Передача выбранной модели: {{model_processing_scope_or_none}}
-- Запрещённые области и действия: {{prohibitions}}
-- Внешние подключения: {{explicitly_authorized_connections_or_none}}
-- Сохранение адаптаций: {{allowed_scope_or_none}}
-- Отзывы и изменения прав: {{revocations_and_dates_or_none}}
 
-Неизвестное право не выдано. Разрешение чтения не равно записи, а локальное хранение не означает локальную обработку моделью. Системные ограничения и более свежий отказ пользователя имеют приоритет.
+This blank template grants no access. Fill it only from an explicit user decision. Never store credentials here.
+
+- Exact home: {{absolute_home_path}}
+- Consent source and scope: {{user_decision}}
+- Permitted reads: {{read_scope_or_none}}
+- Permitted writes: {{write_scope_or_none}}
+- Processing by selected model: {{model_processing_scope_or_none}}
+- Prohibited scopes/actions: {{prohibitions}}
+- External connections: {{explicitly_authorized_connections_or_none}}
+- Persistent adaptations: {{allowed_scope_or_none}}
+- Revocations and changes: {{revocations_and_dates_or_none}}
+
+Unknown rights are not granted. Reading, writing and model processing are separate. Current user revocations and system limits apply.
